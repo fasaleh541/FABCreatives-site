@@ -62,9 +62,13 @@ class Component extends DCLogic {
         'ما شاء الله عالكتاب الطيب، مجموعة من المشاعر العميقة. الصراحة ما خليت الكتاب لين ما خلصته.',
         'خفيف لطيف ما يملل الصراحة. جد استمتعت بقرايته، حسيت جنج تتكلمين عن مشاعري في بعض المواقف.',
         'الكتاب بسيط وفيه جاذبية مب طبيعية لدرجة إني خلصته في نفس اليوم. الكلمات بسيطة بس لها معنى كبير، وأكثر فصل حبيته (صورة أبي). حلوة فكرة إن في همسة بعد كل فصل.'
+      ],
+      'لحظة وشعور': [
+        'كتاب خفيف تخلصينه في جلسة. بشكل عام الكتاب يبعث بالإيجابية والتفاؤل، ويدعو لمراعاة الذات والنهوض بها. أسلوب الكتابة سلس وجميل، وبعض عناوينه رسائل واضحة ومباشرة، وبعضها أشوفها مواساة للروح وراحة للنفس مثل (اصفح عن قلبك بالرضا) و(كن أنت)، هالاثنين مفضلين عندي، وفوقهم (وجودهم عبرة وجمال) حبيته.',
+        'شكرًا على الكتاب والإبداع اللي فيه، وملاحظ التطور في الكتابة عن الكتاب السابق. وإلى مزيد من التقدم والنجاح بإذن الله.'
       ]
     };
-    const reviews = [1, 2, 3, 4].map((n) => ({ n: String(n), book: bk, text: (realReviews[bk] || [])[n - 1] || '[رأي قارئ عن ' + bk + ']', who: (realReviews[bk] || [])[n - 1] ? 'من رسائل القرّاء' : '[اسم القارئ ' + n + ']', bg: n === 2 ? '#120F24' : '#FFFFFF', fg: n === 2 ? '#F6EFE2' : '#120F24', cap: n === 2 ? '#CFC6E0' : '#5A5170' }));
+    const reviews = (realReviews[bk] ? realReviews[bk].map((_, i) => i + 1) : [1, 2, 3, 4]).map((n) => ({ n: String(n), book: bk, text: (realReviews[bk] || [])[n - 1] || '[رأي قارئ عن ' + bk + ']', who: (realReviews[bk] || [])[n - 1] ? 'من رسائل القرّاء' : '[اسم القارئ ' + n + ']', bg: n === 2 ? '#120F24' : '#FFFFFF', fg: n === 2 ? '#F6EFE2' : '#120F24', cap: n === 2 ? '#CFC6E0' : '#5A5170' }));
     return {
       events, evPhotos, bookCards, reviews, revShow: this.state.book >= 0 ? 'block' : 'none', revBook: bk, closeRev: () => this.setState({ book: -1 }), journalColor: cur.hex, journalPhoto: cur.photo, journalInk: cur.ink, colorName: cur.name,
       colors: list.map((c, i) => ({ ...c, ring: i === this.state.picked ? '#120F24' : 'transparent', pick: () => this.setState({ picked: i }) })),
