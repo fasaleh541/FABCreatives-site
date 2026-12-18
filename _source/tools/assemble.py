@@ -134,8 +134,9 @@ graph.append({'@type': 'Product', 'name': 'دفتر بوصلة وأثر', 'alter
               'image': [DOMAIN + '/images/' + f for f in ['journal-four.jpg', 'journal-black.jpg', 'journal-navy.jpg', 'journal-sky.jpg', 'journal-green.jpg']]})
 for name, st in [('جلسة ملهمة', 'التحدث في المؤتمرات والفعاليات · Keynote and Inspirational Talks'),
                  ('ورشة تفاعلية', 'ورش تفاعلية في تطوير الذات · Interactive Workshops'),
-                 ('برنامج تدريبي في تطوير الذات', 'تدريب الأفراد والمؤسسات · Personal Development Training Programs'),
-                 ('بوصلة وأثر للجهات', 'هدايا مؤسسية ذات معنى · Corporate and Event Gifts'),
+                 ('طلب دفتر بوصلة وأثر للجهات', 'هدايا مؤسسية ذات معنى · Corporate and Event Gifts'),
+                 ('لقاءات إذاعية وتلفزيونية', 'لقاءات إعلامية عن الكتابة وتطوير الذات · Radio and TV Interviews'),
+                 ('ضيفة في برامج البودكاست', 'استضافة في البودكاست · Podcast Guest Appearances'),
                  ('صناعة محتوى وشراكات', 'صناعة المحتوى العربي والتعاون مع العلامات التجارية · Arabic Content Creation and Brand Collaborations')]:
     graph.append({'@type': 'Service', 'name': name, 'serviceType': st, 'provider': {'@id': PID}, 'availableLanguage': 'ar', 'url': DOMAIN + '/#services'})
 graph.append({'@type': 'PodcastSeries', '@id': DOMAIN + '/#reesha', 'name': 'بودكاست ريشة', 'alternateName': 'Reesha Podcast', 'url': REESHA,

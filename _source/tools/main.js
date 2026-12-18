@@ -143,3 +143,22 @@ var WEB3FORMS_KEY = '588392b0-42e2-4aae-a02a-26ee1e7d13b8';
   var books = document.querySelector('[data-island="books"]');
   if (books && window.MutationObserver) new MutationObserver(addArrows).observe(books, { childList: true });
 })();
+
+// Date fields: choose from the calendar only (no typing).
+(function () {
+  function openPicker(el) { try { if (el.showPicker) el.showPicker(); } catch (e) {} }
+  var now = new Date();
+  function pad(n) { return (n < 10 ? '0' : '') + n; }
+  var today = now.getFullYear() + '-' + pad(now.getMonth() + 1) + '-' + pad(now.getDate());
+  document.querySelectorAll('input[type="date"]').forEach(function (el) {
+    el.min = today; // no past dates (computed from the visitor's device clock)
+    el.addEventListener('change', function () { if (el.value && el.value < el.min) el.value = ''; });
+    el.addEventListener('click', function () { openPicker(el); });
+    el.addEventListener('keydown', function (e) {
+      if (e.key === 'Tab') return;
+      e.preventDefault();
+      if (e.key === 'Enter' || e.key === ' ') openPicker(el);
+    });
+    el.addEventListener('paste', function (e) { e.preventDefault(); });
+  });
+})();
