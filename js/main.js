@@ -47,3 +47,27 @@
     if (btn) btn.addEventListener('click', send);
   });
 })();
+
+// أسهم للتنقل بين صور حفلات التوقيع على اللابتوب (الماوس لا يسحب)
+(function () {
+  if (!window.matchMedia('(hover: hover) and (pointer: fine)').matches) return;
+  document.querySelectorAll('[style*="scroll-snap-type"]').forEach(function (strip) {
+    var hint = strip.nextElementSibling;
+    if (!hint || hint.tagName !== 'P') return;
+    var wrap = document.createElement('div');
+    wrap.style.cssText = 'display:flex;gap:10px;margin-top:8px';
+    [['→', 'الصور السابقة', 1], ['←', 'الصور التالية', -1]].forEach(function (b) {
+      var btn = document.createElement('button');
+      btn.type = 'button';
+      btn.textContent = b[0];
+      btn.setAttribute('aria-label', b[1]);
+      btn.style.cssText = 'width:48px;height:48px;border-radius:50%;border:2px solid #120F24;background:#FFF;color:#120F24;font:inherit;font-size:22px;font-weight:700;cursor:pointer';
+      btn.addEventListener('click', function () {
+        strip.scrollBy({ left: b[2] * strip.clientWidth * 0.8, behavior: 'smooth' });
+      });
+      wrap.appendChild(btn);
+    });
+    hint.textContent = 'تصفح المزيد من الصور';
+    hint.parentNode.insertBefore(wrap, hint.nextSibling);
+  });
+})();

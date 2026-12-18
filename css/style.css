@@ -8,6 +8,8 @@ a{color:#F0AC15}a:hover{color:#FFD36B}
 @media (prefers-reduced-motion: reduce){.spin,.drift{animation:none}}
 @media (min-width: 900px){.mbar{display:none !important}}
 @media (max-width: 899px){.hbook{display:none !important}}
+form input, form select, form textarea{width:100%;box-sizing:border-box;min-width:0}
+form{align-content:start}
 html{scroll-behavior:smooth}
 .skip{position:absolute;right:-9999px;top:8px;z-index:9;background:#F0AC15;color:#120F24;padding:10px 16px;border-radius:999px;font-weight:700}
 .skip:focus{right:8px}
