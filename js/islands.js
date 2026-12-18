@@ -92,7 +92,7 @@ class Component extends DCLogic {
         { n: '05', title: 'من الكلمة إلى الوطن… كيف يصنع الشاب أثره؟', guest: 'مع الكاتب سعود الشيباني', url: 'https://www.youtube.com/watch?v=vhXTWQzM2wI&list=PLpXfICaDJsor_Xjp1R-KH8VYg0NVzjyV8', thumb: 'https://i.ytimg.com/vi/vhXTWQzM2wI/hqdefault.jpg' },
         { n: '06', title: 'من الحنين… إلى الكلمة والأثر', guest: 'مع الكاتبة رباب الطاهري', url: 'https://www.youtube.com/watch?v=Sr9MJmzGm1U&list=PLpXfICaDJsor_Xjp1R-KH8VYg0NVzjyV8', thumb: 'https://i.ytimg.com/vi/Sr9MJmzGm1U/hqdefault.jpg' },
         { n: '07', title: 'من غرس القيم إلى صناعة الأثر', guest: 'مع الكاتب وليد المرزوقي · ختام الموسم الأول', url: 'https://www.youtube.com/watch?v=gbdpbF7n5WU&list=PLpXfICaDJsor_Xjp1R-KH8VYg0NVzjyV8', thumb: 'https://i.ytimg.com/vi/gbdpbF7n5WU/hqdefault.jpg' }
-      ]).map((e, i) => ({ ...e, pick: () => { this.epLock = Date.now(); this.setState({ ep: i }); }, dot: i === this.state.ep ? '#F0AC15' : '#F6EFE2', op: i === this.state.ep ? '1' : '.72' })),
+      ]).map((e, i) => ({ ...e, pick: () => { this.epLock = Date.now(); this.setState({ ep: i }); }, dot: i === this.state.ep ? '#F0AC15' : '#FFFFFF', op: i === this.state.ep ? '1' : '.72' })),
       epThumb: eps[this.state.ep].thumb, epUrl: eps[this.state.ep].url, epTitle: eps[this.state.ep].title, epN: eps[this.state.ep].n
     };
   }
