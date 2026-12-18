@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /_source/
 
 Sitemap: https://fabcreatives.ae/sitemap.xml
