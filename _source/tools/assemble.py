@@ -139,7 +139,7 @@ for name, st in [('جلسة ملهمة', 'التحدث في المؤتمرات �
                  ('لقاءات إذاعية وتلفزيونية', 'لقاءات إعلامية عن الكتابة وتطوير الذات · Radio and TV Interviews'),
                  ('ضيفة في برامج البودكاست', 'استضافة في البودكاست · Podcast Guest Appearances'),
                  ('صناعة محتوى وشراكات', 'صناعة المحتوى العربي والتعاون مع العلامات التجارية · Arabic Content Creation and Brand Collaborations')]:
-    graph.append({'@type': 'Service', 'name': name, 'serviceType': st, 'provider': {'@id': PID}, 'availableLanguage': 'ar', 'url': DOMAIN + '/#services'})
+    graph.append({'@type': 'Service', 'name': name, 'serviceType': st, 'provider': {'@id': PID}, 'availableLanguage': 'ar', 'areaServed': 'Worldwide', 'availableChannel': {'@type': 'ServiceChannel', 'name': 'حضوريًا أو عن بُعد'}, 'url': DOMAIN + '/#services'})
 graph.append({'@type': 'PodcastSeries', '@id': DOMAIN + '/#reesha', 'name': 'بودكاست ريشة', 'alternateName': 'Reesha Podcast', 'url': REESHA,
               'inLanguage': 'ar', 'author': {'@id': PID},
               'description': 'بودكاست حواري عربي تحاور فيه فاطمة علي البلوشي كتّابًا ومبدعين عن أثر الكلمة والتجارب الإنسانية.'})
@@ -204,7 +204,7 @@ def head(lang, title, desc, url, ld, prefix, og_locale, og_alt):
 '''
 
 ar_title = 'فاطمة علي البلوشي | كاتبة إماراتية ومتحدثة ومدربة في تطوير الذات'
-ar_desc = 'الموقع الرسمي لفاطمة علي البلوشي: كاتبة إماراتية وصانعة محتوى ومتحدثة ملهمة ومدربة معتمدة في تطوير الذات. خمسة إصدارات، ودفتر «بوصلة وأثر»، وبودكاست «ريشة»، وجلسات وورش للأفراد والمؤسسات.'
+ar_desc = 'الموقع الرسمي لفاطمة علي البلوشي: كاتبة إماراتية وصانعة محتوى ومتحدثة ملهمة ومدربة معتمدة في تطوير الذات. خمسة إصدارات، ودفتر «بوصلة وأثر»، وبودكاست «ريشة»، وجلسات وورش للأفراد والمؤسسات، حضوريًا أو عن بُعد، أينما كنتم.'
 open(os.path.join(SITE, 'index.html'), 'w', encoding='utf-8').write(
     head('ar', ar_title, ar_desc, DOMAIN + '/', ld_ar, '', 'ar_AE', 'en_US') +
     '<body>\n<a class="skip" href="#main">انتقل إلى المحتوى</a>\n' + body +
