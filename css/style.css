@@ -11,5 +11,5 @@ a{color:#F0AC15}a:hover{color:#FFD36B}
 form input, form select, form textarea{width:100%;box-sizing:border-box;min-width:0}
 form{align-content:start}
 html{scroll-behavior:smooth}
-.skip{position:absolute;right:-9999px;top:8px;z-index:9;background:#F0AC15;color:#120F24;padding:10px 16px;border-radius:999px;font-weight:700}
-.skip:focus{right:8px}
+.skip{position:absolute;inset-inline-start:8px;top:8px;transform:translateY(-200%);z-index:9;background:#F0AC15;color:#120F24;padding:10px 16px;border-radius:999px;font-weight:700}
+.skip:focus{transform:none}
