@@ -9,6 +9,10 @@ a{color:#F0AC15}a:hover{color:#FFD36B}
 @media (min-width: 900px){.mbar{display:none !important}}
 @media (max-width: 899px){.hbook{display:none !important}}
 form input, form select, form textarea{width:100%;box-sizing:border-box;min-width:0}
+form label{min-width:0;grid-template-columns:minmax(0,1fr)}
+form input[type="date"]{-webkit-appearance:none;appearance:none;display:block;width:100%;max-width:100%;min-width:0;height:56px;line-height:1.2;box-sizing:border-box}
+form input[type="date"]::-webkit-date-and-time-value{text-align:right;min-height:1.2em;margin:0}
+form input[type="date"]::-webkit-datetime-edit{padding:0}
 form{align-content:start}
 /* ===== التصفح القصصي: حركة مرتبطة بالتمرير (CSS فقط) ===== */
 .thread{display:none}
