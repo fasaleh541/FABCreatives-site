@@ -228,5 +228,5 @@ alts = '\n'.join(f'    <xhtml:link rel="alternate" hreflang="{l}" href="{DOMAIN}
 open(os.path.join(SITE, 'sitemap.xml'), 'w', encoding='utf-8').write(
     '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' +
     ''.join(f'  <url>\n    <loc>{DOMAIN}{p}</loc>\n    <lastmod>{TODAY}</lastmod>\n{alts}\n  </url>\n' for p in ['/', '/en/']) + '</urlset>\n')
-open(os.path.join(SITE, 'robots.txt'), 'w', encoding='utf-8').write(f'User-agent: *\nAllow: /\n\nSitemap: {DOMAIN}/sitemap.xml\n')
+open(os.path.join(SITE, 'robots.txt'), 'w', encoding='utf-8').write(f'User-agent: *\nAllow: /\nDisallow: /_source/\n\nSitemap: {DOMAIN}/sitemap.xml\n')
 print('ok; images', len(sizes))
