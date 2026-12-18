@@ -384,6 +384,7 @@
 <body>
 <a class="skip" href="#main">انتقل إلى المحتوى</a>
 <div dir="rtl" style="font-family: 'IBM Plex Sans Arabic', sans-serif; color: #F6EFE2; background: #120F24; overflow-x: clip">
+<div class="thread" aria-hidden="true"></div>
 
 <!-- NAV -->
 <header style="padding: 20px clamp(16px, 5vw, 72px) 8px; display: flex; flex-wrap: wrap; align-items: center; gap: 16px 24px">
@@ -404,12 +405,12 @@
 <p style="margin: 28px 0 0; max-width: 560px; font-size: 20px; line-height: 1.8; color: #CFC6E0">كل شيء يبدأ بفكرة، أو كلمة، أو شعور يستحق أن يصل. أنا فاطمة علي البلوشي، أكتب وأتحدث وأصنع مساحات يلتقي فيها الناس بأنفسهم.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 36px">
 <a href="#booking" style="background: #F0AC15; color: #120F24; flex: 1 1 260px; max-width: 340px; text-align: center; padding: 18px 28px; border-radius: 999px; font-size: 19px; font-weight: 700; text-decoration: none">احجز جلسة لفعالياتك مع فاطمة</a>
-<a href="#compass" style="background: #E8573F; color: #FFF7EC; flex: 1 1 260px; max-width: 340px; text-align: center; padding: 18px 28px; border-radius: 999px; font-size: 19px; font-weight: 700; text-decoration: none">اطلب دفتر بوصلة وأثر</a>
+<a href="#compass" style="background: #120F24; color: #F0AC15; box-shadow: inset 0 0 0 2px #F0AC15; flex: 1 1 260px; max-width: 340px; text-align: center; padding: 18px 28px; border-radius: 999px; font-size: 19px; font-weight: 700; text-decoration: none">اطلب دفتر بوصلة وأثر</a>
 </div>
 </div>
 <div style="flex: 1 1 340px; max-width: 440px; position: relative">
 <img fetchpriority="high" decoding="async" src="images/fatma-hero.jpg" alt="فاطمة علي البلوشي، كاتبة إماراتية ومتحدثة ومدربة في تطوير الذات" style="width: 100%; aspect-ratio: 3 / 4; border-radius: 220px 220px 24px 24px; object-fit: cover; object-position: 50% 20%; display: block">
-<div style="position: absolute; bottom: -22px; right: -12px; background: #E8573F; color: #FFF7EC; padding: 14px 20px; border-radius: 16px; font-family: 'IBM Plex Sans Arabic', sans-serif; font-weight: 700; font-size: 24px; transform: rotate(-4deg)">أطمح لصنع الأثر الإيجابي</div>
+<div style="position: absolute; bottom: -22px; right: -12px; background: #F0AC15; color: #120F24; padding: 14px 20px; border-radius: 16px; font-family: 'IBM Plex Sans Arabic', sans-serif; font-weight: 700; font-size: 24px; transform: rotate(-4deg)">أطمح لصنع الأثر الإيجابي</div>
 </div>
 </section>
 
@@ -419,11 +420,10 @@
 </div>
 
 <!-- NUMBERS -->
-<section style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 24px; padding: 96px clamp(16px, 5vw, 72px) 48px; text-align: center">
-<div><div style="font-family: 'IBM Plex Sans Arabic', sans-serif; font-weight: 700; font-size: 96px; color: #F0AC15; line-height: 1">5</div><div style="font-size: 18px; color: #CFC6E0">إصدارات</div></div>
-<div><div style="font-family: 'IBM Plex Sans Arabic', sans-serif; font-weight: 700; font-size: 96px; color: #F0AC15; line-height: 1">7</div><div style="font-size: 18px; color: #CFC6E0">حلقات من ريشة</div></div>
-<div><div style="font-family: 'IBM Plex Sans Arabic', sans-serif; font-weight: 700; font-size: 96px; color: #F0AC15; line-height: 1">5</div><div style="font-size: 18px; color: #CFC6E0">منصات وفعاليات</div></div>
-<div><div style="font-family: 'IBM Plex Sans Arabic', sans-serif; font-weight: 700; font-size: 96px; color: #F0AC15; line-height: 1">4</div><div style="font-size: 18px; color: #CFC6E0">ألوان للبوصلة</div></div>
+<section style="display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(8px, 3vw, 24px); max-width: 1100px; margin: 0 auto; padding: 96px clamp(16px, 5vw, 72px) 48px; text-align: center">
+<div><div class="num" style="font-family: 'IBM Plex Sans Arabic', sans-serif; font-weight: 700; font-size: clamp(44px, 12vw, 96px); color: #F0AC15; line-height: 1">5</div><div style="font-size: clamp(14px, 3.8vw, 18px); color: #CFC6E0; margin-top: 6px">إصدارات</div></div>
+<div><div class="num" style="font-family: 'IBM Plex Sans Arabic', sans-serif; font-weight: 700; font-size: clamp(44px, 12vw, 96px); color: #F0AC15; line-height: 1">7</div><div style="font-size: clamp(14px, 3.8vw, 18px); color: #CFC6E0; margin-top: 6px">حلقات من ريشة</div></div>
+<div><div class="num" style="font-family: 'IBM Plex Sans Arabic', sans-serif; font-weight: 700; font-size: clamp(44px, 12vw, 96px); color: #F0AC15; line-height: 1"><span dir="ltr">+20</span></div><div style="font-size: clamp(14px, 3.8vw, 18px); color: #CFC6E0; margin-top: 6px">منصة وفعالية</div></div>
 </section>
 
 <!-- BOOKS -->
@@ -432,19 +432,19 @@
 <h2 style="margin: 0 0 48px; font-family: 'IBM Plex Sans Arabic', sans-serif; font-weight: 700; font-size: clamp(36px, 5vw, 64px); line-height: 1.25">خمسة إصدارات… اجتمعت في رسالة الأثر</h2>
 <div style="display: flex; flex-wrap: wrap; gap: 28px; justify-content: center; align-items: flex-end">
 
-<figure style="margin: 0; width: 210px; transform: rotate(-3deg)"><figcaption style="margin-bottom: 14px; font-weight: 700; font-size: 18px"><span style="display: block; font-size: 14px; font-weight: 600; color: #B57D06; margin-bottom: 4px">الإصدار الخامس</span>يكفي إن الله يدري <span style="display: inline-block; background: #E8573F; color: #FFF; font-size: 12px; padding: 2px 8px; border-radius: 999px">جديد</span></figcaption><img loading="lazy" decoding="async" src="images/book-1.jpg" alt="فاطمة علي البلوشي تحمل كتابها «يكفي إن الله يدري»، الإصدار الخامس" style="display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 18px; box-shadow: 0 18px 30px rgba(18,15,36,.25)"><button type="button" data-list="bookCards" data-i="0" data-fn="pick" aria-expanded="false" style="font: inherit; width: 100%; margin-top: 14px; display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 10px 16px; border-radius: 999px; border: 2px solid #120F24; background: transparent; color: #120F24; font-weight: 700; font-size: 15px; cursor: pointer"><span>انطباعات القرّاء</span><span style="font-size: 13px; opacity: .85">إظهار ▼</span></button></figure>
+<figure style="margin: 0; width: 210px; transform: rotate(-3deg)"><figcaption style="margin-bottom: 14px; font-weight: 700; font-size: 18px"><span style="display: block; font-size: 14px; font-weight: 600; color: #B57D06; margin-bottom: 4px">الإصدار الخامس</span>يكفي إن الله يدري <span style="display: inline-block; background: #F0AC15; color: #120F24; font-size: 12px; padding: 2px 8px; border-radius: 999px">جديد</span></figcaption><img loading="lazy" decoding="async" src="images/book-1.jpg" alt="فاطمة علي البلوشي تحمل كتابها «يكفي إن الله يدري»، الإصدار الخامس" style="display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 18px; box-shadow: 0 18px 30px rgba(18,15,36,.25)"><button type="button" data-list="bookCards" data-i="0" data-fn="pick" aria-expanded="false" style="font: inherit; width: 100%; margin-top: 14px; display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 10px 16px; border-radius: 999px; border: 2px solid #120F24; background: transparent; color: #120F24; font-weight: 700; font-size: 15px; cursor: pointer"><span>انطباعات القرّاء</span><span style="font-size: 13px; opacity: .85">إظهار ▼</span></button></figure>
 
-<figure style="margin: 0; width: 210px; transform: rotate(2deg) translateY(-24px)"><figcaption style="margin-bottom: 14px; font-weight: 700; font-size: 18px"><span style="display: block; font-size: 14px; font-weight: 600; color: #B57D06; margin-bottom: 4px">الإصدار الرابع</span>بشكل مفاجئ <span style="display: none; background: #E8573F; color: #FFF; font-size: 12px; padding: 2px 8px; border-radius: 999px">جديد</span></figcaption><img loading="lazy" decoding="async" src="images/book-2.jpg" alt="فاطمة علي البلوشي تحمل كتابها «بشكل مفاجئ»، الإصدار الرابع" style="display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 18px; box-shadow: 0 18px 30px rgba(18,15,36,.25)"><button type="button" data-list="bookCards" data-i="1" data-fn="pick" aria-expanded="false" style="font: inherit; width: 100%; margin-top: 14px; display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 10px 16px; border-radius: 999px; border: 2px solid #120F24; background: transparent; color: #120F24; font-weight: 700; font-size: 15px; cursor: pointer"><span>انطباعات القرّاء</span><span style="font-size: 13px; opacity: .85">إظهار ▼</span></button></figure>
+<figure style="margin: 0; width: 210px; transform: rotate(2deg) translateY(-24px)"><figcaption style="margin-bottom: 14px; font-weight: 700; font-size: 18px"><span style="display: block; font-size: 14px; font-weight: 600; color: #B57D06; margin-bottom: 4px">الإصدار الرابع</span>بشكل مفاجئ <span style="display: none; background: #F0AC15; color: #120F24; font-size: 12px; padding: 2px 8px; border-radius: 999px">جديد</span></figcaption><img loading="lazy" decoding="async" src="images/book-2.jpg" alt="فاطمة علي البلوشي تحمل كتابها «بشكل مفاجئ»، الإصدار الرابع" style="display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 18px; box-shadow: 0 18px 30px rgba(18,15,36,.25)"><button type="button" data-list="bookCards" data-i="1" data-fn="pick" aria-expanded="false" style="font: inherit; width: 100%; margin-top: 14px; display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 10px 16px; border-radius: 999px; border: 2px solid #120F24; background: transparent; color: #120F24; font-weight: 700; font-size: 15px; cursor: pointer"><span>انطباعات القرّاء</span><span style="font-size: 13px; opacity: .85">إظهار ▼</span></button></figure>
 
-<figure style="margin: 0; width: 210px; transform: rotate(-1deg)"><figcaption style="margin-bottom: 14px; font-weight: 700; font-size: 18px"><span style="display: block; font-size: 14px; font-weight: 600; color: #B57D06; margin-bottom: 4px">الإصدار الثالث</span>حين يختارك القدر <span style="display: none; background: #E8573F; color: #FFF; font-size: 12px; padding: 2px 8px; border-radius: 999px">جديد</span></figcaption><img loading="lazy" decoding="async" src="images/book-3.jpg" alt="فاطمة علي البلوشي تحمل كتابها «حين يختارك القدر»، الإصدار الثالث" style="display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 18px; box-shadow: 0 18px 30px rgba(18,15,36,.25)"><button type="button" data-list="bookCards" data-i="2" data-fn="pick" aria-expanded="false" style="font: inherit; width: 100%; margin-top: 14px; display: none; align-items: center; justify-content: space-between; gap: 8px; padding: 10px 16px; border-radius: 999px; border: 2px solid #120F24; background: transparent; color: #120F24; font-weight: 700; font-size: 15px; cursor: pointer"><span>انطباعات القرّاء</span><span style="font-size: 13px; opacity: .85">إظهار ▼</span></button></figure>
+<figure style="margin: 0; width: 210px; transform: rotate(-1deg)"><figcaption style="margin-bottom: 14px; font-weight: 700; font-size: 18px"><span style="display: block; font-size: 14px; font-weight: 600; color: #B57D06; margin-bottom: 4px">الإصدار الثالث</span>حين يختارك القدر <span style="display: none; background: #F0AC15; color: #120F24; font-size: 12px; padding: 2px 8px; border-radius: 999px">جديد</span></figcaption><img loading="lazy" decoding="async" src="images/book-3.jpg" alt="فاطمة علي البلوشي تحمل كتابها «حين يختارك القدر»، الإصدار الثالث" style="display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 18px; box-shadow: 0 18px 30px rgba(18,15,36,.25)"><button type="button" data-list="bookCards" data-i="2" data-fn="pick" aria-expanded="false" style="font: inherit; width: 100%; margin-top: 14px; display: none; align-items: center; justify-content: space-between; gap: 8px; padding: 10px 16px; border-radius: 999px; border: 2px solid #120F24; background: transparent; color: #120F24; font-weight: 700; font-size: 15px; cursor: pointer"><span>انطباعات القرّاء</span><span style="font-size: 13px; opacity: .85">إظهار ▼</span></button></figure>
 
-<figure style="margin: 0; width: 210px; transform: rotate(3deg) translateY(-16px)"><figcaption style="margin-bottom: 14px; font-weight: 700; font-size: 18px"><span style="display: block; font-size: 14px; font-weight: 600; color: #B57D06; margin-bottom: 4px">الإصدار الثاني</span>لحظة وشعور <span style="display: none; background: #E8573F; color: #FFF; font-size: 12px; padding: 2px 8px; border-radius: 999px">جديد</span></figcaption><img loading="lazy" decoding="async" src="images/book-4.jpg" alt="فاطمة علي البلوشي تحمل كتابها «لحظة وشعور»، الإصدار الثاني" style="display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 18px; box-shadow: 0 18px 30px rgba(18,15,36,.25)"><button type="button" data-list="bookCards" data-i="3" data-fn="pick" aria-expanded="false" style="font: inherit; width: 100%; margin-top: 14px; display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 10px 16px; border-radius: 999px; border: 2px solid #120F24; background: transparent; color: #120F24; font-weight: 700; font-size: 15px; cursor: pointer"><span>انطباعات القرّاء</span><span style="font-size: 13px; opacity: .85">إظهار ▼</span></button></figure>
+<figure style="margin: 0; width: 210px; transform: rotate(3deg) translateY(-16px)"><figcaption style="margin-bottom: 14px; font-weight: 700; font-size: 18px"><span style="display: block; font-size: 14px; font-weight: 600; color: #B57D06; margin-bottom: 4px">الإصدار الثاني</span>لحظة وشعور <span style="display: none; background: #F0AC15; color: #120F24; font-size: 12px; padding: 2px 8px; border-radius: 999px">جديد</span></figcaption><img loading="lazy" decoding="async" src="images/book-4.jpg" alt="فاطمة علي البلوشي تحمل كتابها «لحظة وشعور»، الإصدار الثاني" style="display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 18px; box-shadow: 0 18px 30px rgba(18,15,36,.25)"><button type="button" data-list="bookCards" data-i="3" data-fn="pick" aria-expanded="false" style="font: inherit; width: 100%; margin-top: 14px; display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 10px 16px; border-radius: 999px; border: 2px solid #120F24; background: transparent; color: #120F24; font-weight: 700; font-size: 15px; cursor: pointer"><span>انطباعات القرّاء</span><span style="font-size: 13px; opacity: .85">إظهار ▼</span></button></figure>
 
-<figure style="margin: 0; width: 210px; transform: rotate(-2deg)"><figcaption style="margin-bottom: 14px; font-weight: 700; font-size: 18px"><span style="display: block; font-size: 14px; font-weight: 600; color: #B57D06; margin-bottom: 4px">الإصدار الأول</span>مشاعر قلم <span style="display: none; background: #E8573F; color: #FFF; font-size: 12px; padding: 2px 8px; border-radius: 999px">جديد</span></figcaption><img loading="lazy" decoding="async" src="images/book-5.jpg" alt="فاطمة علي البلوشي تحمل كتابها «مشاعر قلم»، الإصدار الأول" style="display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 18px; box-shadow: 0 18px 30px rgba(18,15,36,.25)"><button type="button" data-list="bookCards" data-i="4" data-fn="pick" aria-expanded="false" style="font: inherit; width: 100%; margin-top: 14px; display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 10px 16px; border-radius: 999px; border: 2px solid #120F24; background: transparent; color: #120F24; font-weight: 700; font-size: 15px; cursor: pointer"><span>انطباعات القرّاء</span><span style="font-size: 13px; opacity: .85">إظهار ▼</span></button></figure>
+<figure style="margin: 0; width: 210px; transform: rotate(-2deg)"><figcaption style="margin-bottom: 14px; font-weight: 700; font-size: 18px"><span style="display: block; font-size: 14px; font-weight: 600; color: #B57D06; margin-bottom: 4px">الإصدار الأول</span>مشاعر قلم <span style="display: none; background: #F0AC15; color: #120F24; font-size: 12px; padding: 2px 8px; border-radius: 999px">جديد</span></figcaption><img loading="lazy" decoding="async" src="images/book-5.jpg" alt="فاطمة علي البلوشي تحمل كتابها «مشاعر قلم»، الإصدار الأول" style="display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 18px; box-shadow: 0 18px 30px rgba(18,15,36,.25)"><button type="button" data-list="bookCards" data-i="4" data-fn="pick" aria-expanded="false" style="font: inherit; width: 100%; margin-top: 14px; display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 10px 16px; border-radius: 999px; border: 2px solid #120F24; background: transparent; color: #120F24; font-weight: 700; font-size: 15px; cursor: pointer"><span>انطباعات القرّاء</span><span style="font-size: 13px; opacity: .85">إظهار ▼</span></button></figure>
 
 </div>
 <div style="display: none; margin-top: 40px; background: #EFE4CF; border-radius: 32px; padding: clamp(20px, 3vw, 36px)">
-<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 20px"><h3 style="margin: 0; font-family: 'IBM Plex Sans Arabic', sans-serif; font-weight: 700; font-size: 28px">ماذا قال القرّاء عن «يكفي إن الله يدري»؟</h3><button type="button" data-act="closeRev" style="font: inherit; background: transparent; border: 0; color: #B8460F; font-weight: 700; font-size: 16px; cursor: pointer">إغلاق ✕</button></div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 20px"><h3 style="margin: 0; font-family: 'IBM Plex Sans Arabic', sans-serif; font-weight: 700; font-size: 28px">ماذا قال القرّاء عن «يكفي إن الله يدري»؟</h3><button type="button" data-act="closeRev" style="font: inherit; background: transparent; border: 0; color: #8A5A00; font-weight: 700; font-size: 16px; cursor: pointer">إغلاق ✕</button></div>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px">
 
 <figure style="margin: 0; background: #FFFFFF; color: #120F24; border-radius: 24px; padding: 24px; display: flex; flex-direction: column; gap: 14px"><div style="color: #F0AC15; font-size: 18px">★★★★★</div><blockquote style="margin: 0; font-size: 17px; line-height: 1.8">«شكرًا على الكتاب الرائع، كلمات خفيفة مريحة تلامس القلب وتريح النفس المتعبة. مبدعة دائمًا في كتاباتك. تعرفين هذا الكتاب لازم يكون موجود في المستشفيات، حق المرضى اللي وضعهم الصحي تعبان وحق عائلاتهم، أحس بيخفف عنهم وعن الأهالي.»</blockquote><figcaption style="margin-top: auto; font-size: 14px; color: #5A5170">من رسائل القرّاء</figcaption></figure>
@@ -455,7 +455,7 @@
 
 </div>
 <!-- مخفي حتى يجهز المحتوى (صفحة الكتاب):
-<p style="margin: 20px 0 0"><a href="#books" style="color: #B8460F; font-weight: 700">اقرأ كل الآراء في صفحة الكتاب ←</a></p>
+<p style="margin: 20px 0 0"><a href="#books" style="color: #8A5A00; font-weight: 700">اقرأ كل الآراء في صفحة الكتاب ←</a></p>
 -->
 </div>
 <h3 style="margin: 80px 0 8px; font-family: 'IBM Plex Sans Arabic', sans-serif; font-weight: 700; font-size: 40px">من حفلات التوقيع</h3>
@@ -474,7 +474,7 @@
 <img decoding="async" src="images/signing-11.jpg" alt="فاطمة علي البلوشي مع القرّاء في حفل توقيع كتبها (صورة 11)" loading="lazy" style="flex: 0 0 min(78vw, 360px); width: min(78vw, 360px); aspect-ratio: 4 / 5; object-fit: cover; scroll-snap-align: start; border-radius: 24px; box-shadow: 0 14px 28px rgba(18,15,36,.12)">
 <img decoding="async" src="images/signing-12.jpg" alt="فاطمة علي البلوشي مع القرّاء في حفل توقيع كتبها (صورة 12)" loading="lazy" style="flex: 0 0 min(78vw, 360px); width: min(78vw, 360px); aspect-ratio: 4 / 5; object-fit: cover; scroll-snap-align: start; border-radius: 24px; box-shadow: 0 14px 28px rgba(18,15,36,.12)">
 </div>
-<p style="margin: 4px 0 0; font-size: 15px; font-weight: 600; color: #B8460F">اسحب لمشاهدة المزيد ←</p>
+<p style="margin: 4px 0 0; font-size: 15px; font-weight: 600; color: #8A5A00">اسحب لمشاهدة المزيد ←</p>
 
 </section>
 
@@ -489,13 +489,13 @@
 </div>
 </div>
 <div style="flex: 999 1 420px; min-width: 0">
-<p style="margin: 0; font-family: 'IBM Plex Sans Arabic', sans-serif; font-weight: 700; color: #B8460F; font-size: 18px">دفتر تفاعلي</p>
+<p style="margin: 0; font-family: 'IBM Plex Sans Arabic', sans-serif; font-weight: 700; color: #8A5A00; font-size: 18px">دفتر تفاعلي</p>
 <h2 style="margin: 8px 0 20px; font-family: 'IBM Plex Sans Arabic', sans-serif; font-weight: 700; font-size: clamp(44px, 6vw, 80px); line-height: 1.1">دفترٌ يعيدك إلى نفسك</h2>
 <p style="margin: 0 0 28px; font-size: 19px; line-height: 1.8; max-width: 560px">أسئلة وصفحات ومساحة للكتابة. صنعتُ البوصلة، والأثرُ تكتبه أنت.</p>
 <ul style="list-style: none; margin: 0 0 28px; padding: 0; display: grid; gap: 12px; font-size: 17px">
-<li style="display: flex; gap: 12px; align-items: baseline"><span style="color: #E8573F; font-weight: 700">1</span>أسئلة تأملية تساعدك تعرف أين تقف وإلى أين تريد</li>
-<li style="display: flex; gap: 12px; align-items: baseline"><span style="color: #E8573F; font-weight: 700">2</span>صفحات لتحديد أهدافك ومتابعة أثرك</li>
-<li style="display: flex; gap: 12px; align-items: baseline"><span style="color: #E8573F; font-weight: 700">3</span>مساحة حرّة للكتابة والتعبير</li>
+<li style="display: flex; gap: 12px; align-items: baseline"><span style="color: #B57D06; font-weight: 700">1</span>أسئلة تأملية تساعدك تعرف أين تقف وإلى أين تريد</li>
+<li style="display: flex; gap: 12px; align-items: baseline"><span style="color: #B57D06; font-weight: 700">2</span>صفحات لتحديد أهدافك ومتابعة أثرك</li>
+<li style="display: flex; gap: 12px; align-items: baseline"><span style="color: #B57D06; font-weight: 700">3</span>مساحة حرّة للكتابة والتعبير</li>
 </ul>
 <p style="margin: 0 0 10px; font-weight: 700">اطلبه…</p>
 <div style="display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 28px">
@@ -583,21 +583,21 @@
 
 <!-- SERVICES -->
 <section id="services" style="padding: 112px clamp(16px, 5vw, 72px); background: #F6EFE2; color: #120F24">
-<p style="margin: 0; font-weight: 700; color: #B8460F; font-size: 18px">خدماتي</p>
+<p style="margin: 0; font-weight: 700; color: #8A5A00; font-size: 18px">خدماتي</p>
 <h2 style="margin: 8px 0 16px; font-weight: 700; font-size: clamp(44px, 6vw, 80px); line-height: 1.15">ماذا يمكن أن نصنع معًا؟</h2>
 <p style="margin: 0 0 48px; font-size: 19px; line-height: 1.8; max-width: 620px">من الكلمة المكتوبة إلى الكلمة التي تُقال، أصمم معكم تجربة في تطوير الذات تناسب جهتكم وجمهوركم.</p>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(210px, 100%), 1fr)); gap: 20px">
-<article style="background: #FFFFFF; border-radius: 28px; padding: 28px; display: flex; flex-direction: column; gap: 12px"><span style="color: #B8460F; font-weight: 700">01</span><span style="font-size: 26px; font-weight: 700">جلسة ملهمة</span><span style="line-height: 1.7; color: #3A3354">حديث يترك أثرًا في المؤتمرات والمنتديات والمناسبات.</span><span style="font-size: 15px; color: #5A5170">حضوري أو عن بُعد</span><a href="#booking" style="margin-top: auto; padding-top: 12px; color: #B8460F; font-weight: 700">احجز ←</a></article>
-<article style="background: #120F24; color: #F6EFE2; border-radius: 28px; padding: 32px; display: flex; flex-direction: column; gap: 12px"><span style="color: #F0AC15; font-weight: 700">02 · الأكثر طلبًا</span><span style="font-size: 26px; font-weight: 700">ورشة تفاعلية</span><span style="line-height: 1.7; color: #CFC6E0">تمارين وكتابة وحوار مع فريقكم حول هدف واحد.</span><!-- مخفي حتى يجهز المحتوى (مدة الورشة):
+<article style="background: #FFFFFF; border-radius: 28px; padding: 28px; display: flex; flex-direction: column; gap: 12px"><span style="color: #8A5A00; font-weight: 700">01</span><span style="font-size: 26px; font-weight: 700">جلسة ملهمة</span><span style="line-height: 1.7; color: #3A3354">حديث يترك أثرًا في المؤتمرات والمنتديات والمناسبات.</span><span style="font-size: 15px; color: #5A5170">حضوري أو عن بُعد</span><a href="#booking" style="margin-top: auto; padding-top: 12px; color: #8A5A00; font-weight: 700">احجز ←</a></article>
+<article style="background: #F0AC15; color: #120F24; border-radius: 28px; padding: 32px; display: flex; flex-direction: column; gap: 12px"><span style="font-weight: 700">02 · الأكثر طلبًا</span><span style="font-size: 26px; font-weight: 700">ورشة تفاعلية</span><span style="line-height: 1.7">تمارين وكتابة وحوار مع فريقكم حول هدف واحد.</span><!-- مخفي حتى يجهز المحتوى (مدة الورشة):
 <span style="font-size: 15px; color: #CFC6E0">[2–3 ساعات] · [حتى 30 مشاركًا]</span>
---><a href="#booking" style="margin-top: auto; padding-top: 12px; color: #F0AC15; font-weight: 700">احجز ←</a></article>
-<article style="background: #FFFFFF; border-radius: 28px; padding: 32px; display: flex; flex-direction: column; gap: 12px"><span style="color: #B8460F; font-weight: 700">03</span><span style="font-size: 26px; font-weight: 700">برنامج تدريبي في تطوير الذات</span><span style="line-height: 1.7; color: #3A3354">رحلة من عدة لقاءات لمجموعة ثابتة، مع متابعة بينها.</span><!-- مخفي حتى يجهز المحتوى (عدد اللقاءات):
+--><a href="#booking" style="margin-top: auto; padding-top: 12px; color: #120F24; font-weight: 700">احجز ←</a></article>
+<article style="background: #FFFFFF; border-radius: 28px; padding: 32px; display: flex; flex-direction: column; gap: 12px"><span style="color: #8A5A00; font-weight: 700">03</span><span style="font-size: 26px; font-weight: 700">برنامج تدريبي في تطوير الذات</span><span style="line-height: 1.7; color: #3A3354">رحلة من عدة لقاءات لمجموعة ثابتة، مع متابعة بينها.</span><!-- مخفي حتى يجهز المحتوى (عدد اللقاءات):
 <span style="font-size: 15px; color: #5A5170">[4 لقاءات] · [مجموعة صغيرة]</span>
---><a href="#booking" style="margin-top: auto; padding-top: 12px; color: #B8460F; font-weight: 700">احجز ←</a></article>
-<article style="background: #E8573F; color: #FFF7EC; border-radius: 28px; padding: 32px; display: flex; flex-direction: column; gap: 12px"><span style="font-weight: 700">04</span><span style="font-size: 26px; font-weight: 700">بوصلة وأثر للجهات</span><span style="line-height: 1.7">طلبات بالجملة لفرق العمل والمناسبات، مع إمكانية إضافة شعار الجهة.</span><!-- مخفي حتى يجهز المحتوى (الحد الأدنى للنسخ):
+--><a href="#booking" style="margin-top: auto; padding-top: 12px; color: #8A5A00; font-weight: 700">احجز ←</a></article>
+<article style="background: #F0AC15; color: #120F24; border-radius: 28px; padding: 32px; display: flex; flex-direction: column; gap: 12px"><span style="font-weight: 700">04</span><span style="font-size: 26px; font-weight: 700">بوصلة وأثر للجهات</span><span style="line-height: 1.7">طلبات بالجملة لفرق العمل والمناسبات، مع إمكانية إضافة شعار الجهة.</span><!-- مخفي حتى يجهز المحتوى (الحد الأدنى للنسخ):
 <span style="font-size: 15px">ابتداءً من [عدد] نسخة</span>
---><a href="#booking" style="margin-top: auto; padding-top: 12px; color: #FFF7EC; font-weight: 700">اطلب عرض سعر ←</a></article>
-<article style="background: #FFFFFF; border-radius: 28px; padding: 32px; display: flex; flex-direction: column; gap: 12px"><span style="color: #B8460F; font-weight: 700">05</span><span style="font-size: 26px; font-weight: 700">صناعة محتوى وشراكات</span><span style="line-height: 1.7; color: #3A3354">محتوى يحمل رسالتكم بصوت قريب من الناس.</span><span style="font-size: 15px; color: #5A5170">مقاطع قصيرة · حملات · تعاونات</span><a href="#booking" style="margin-top: auto; padding-top: 12px; color: #B8460F; font-weight: 700">تواصل ←</a></article>
+--><a href="#booking" style="margin-top: auto; padding-top: 12px; color: #120F24; font-weight: 700">اطلب عرض سعر ←</a></article>
+<article style="background: #FFFFFF; border-radius: 28px; padding: 32px; display: flex; flex-direction: column; gap: 12px"><span style="color: #8A5A00; font-weight: 700">05</span><span style="font-size: 26px; font-weight: 700">صناعة محتوى وشراكات</span><span style="line-height: 1.7; color: #3A3354">محتوى يحمل رسالتكم بصوت قريب من الناس.</span><span style="font-size: 15px; color: #5A5170">مقاطع قصيرة · حملات · تعاونات</span><a href="#booking" style="margin-top: auto; padding-top: 12px; color: #8A5A00; font-weight: 700">تواصل ←</a></article>
 </div>
 <div id="booking" style="margin-top: 80px; background: #F0AC15; color: #120F24; border-radius: 36px; padding: clamp(24px, 4vw, 56px); display: flex; flex-wrap: wrap; gap: 40px">
 <div style="flex: 1 1 280px"><h3 style="margin: 0 0 12px; font-size: clamp(32px, 4vw, 48px); font-weight: 700; line-height: 1.2">احجزوا أو اطلبوا عرضًا</h3><p style="margin: 0; font-size: 18px; line-height: 1.8">أخبروني عن مناسبتكم، وأرد عليكم في أقرب وقت.</p></div>
@@ -649,7 +649,7 @@
 
 <!-- PARTNERS -->
 <section id="partners" style="padding: 96px clamp(16px, 5vw, 72px); background: #F6EFE2; color: #120F24; text-align: center">
-<p style="margin: 0; font-weight: 700; color: #B8460F; font-size: 18px">شركاء الأثر</p>
+<p style="margin: 0; font-weight: 700; color: #8A5A00; font-size: 18px">شركاء الأثر</p>
 <h2 style="margin: 8px 0 16px; font-weight: 700; font-size: clamp(36px, 5vw, 64px); line-height: 1.2">جهات تعاونا معهم</h2>
 <p style="margin: 0 auto 40px; font-size: 18px; line-height: 1.8; max-width: 560px; color: #3A3354">مؤسسات حكومية، وجامعات، وجهات شبابية جمعتنا بها الكلمة والأثر.</p>
 <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; max-width: 1000px; margin: 0 auto">
@@ -664,12 +664,12 @@
 </section>
 
 <!-- REESHA -->
-<section id="reesha" style="padding: 112px clamp(16px, 5vw, 72px); background: #2A1F5C; display: flex; flex-wrap: wrap; gap: 56px">
+<section id="reesha" style="padding: 112px clamp(16px, 5vw, 72px); background: #120F24; display: flex; flex-wrap: wrap; gap: 56px">
 <div style="flex: 1 1 320px">
 <img width="543" height="582" loading="lazy" decoding="async" src="images/reesha-logo.png" alt="شعار بودكاست ريشة" style="width: 130px; height: auto; display: block">
 <h2 style="margin: 16px 0; font-family: 'IBM Plex Sans Arabic', sans-serif; font-weight: 700; font-size: clamp(64px, 8vw, 112px); line-height: 1; color: #F0AC15">ريشة</h2>
 <p style="margin: 0 0 28px; font-size: 20px; line-height: 1.8; color: #E3DBF2">بعض القصص… أجمل لما نسمعها بصوت أصحابها.</p>
-<p style="margin: 0 0 28px; max-width: 460px; border: 1.5px solid #4A3F80; border-radius: 20px; padding: 20px 22px; font-size: 18px; line-height: 1.9; color: #E3DBF2">«ريشة» مساحة للحوار، أقترب فيها من الإنسان خلف التجربة، وأستمع إلى حكايات وأفكار ومواقف تستحق أن تُروى.</p>
+<p style="margin: 0 0 28px; max-width: 460px; border: 1.5px solid rgba(246,239,226,.22); border-radius: 20px; padding: 20px 22px; font-size: 18px; line-height: 1.9; color: #E3DBF2">«ريشة» مساحة للحوار، أقترب فيها من الإنسان خلف التجربة، وأستمع إلى حكايات وأفكار ومواقف تستحق أن تُروى.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 12px">
 <a href="https://youtube.com/playlist?list=PLpXfICaDJsor_Xjp1R-KH8VYg0NVzjyV8" target="_blank" rel="noopener" style="background: #F0AC15; color: #120F24; padding: 14px 24px; border-radius: 999px; font-weight: 700; text-decoration: none">شاهد على يوتيوب</a>
 </div>
@@ -684,10 +684,10 @@
 <span style="background: #F0AC15; color: #120F24; font-weight: 700; padding: 10px 18px; border-radius: 999px; white-space: nowrap; display: inline-flex; align-items: center; gap: 8px">شاهد الحلقة <svg viewBox="0 0 24 24" style="width: 14px; height: 14px"><path d="M6 4 L20 12 L6 20 Z" fill="#120F24"></path></svg></span>
 </span>
 </a>
-<ol style="list-style: none; margin: 0 0 120px; padding: 0; border-right: 2px solid #4A3F80">
+<ol style="list-style: none; margin: 0 0 120px; padding: 0; border-right: 2px solid rgba(246,239,226,.22)">
 
 <li data-ep="" style="position: relative; padding: 0 28px 0 0">
-<button type="button" data-list="episodes" data-i="0" data-fn="pick" style="all: unset; cursor: pointer; display: flex; gap: 16px; align-items: baseline; width: 100%; padding: 16px 0; border-bottom: 1px dashed #4A3F80; opacity: 1; color: #F6EFE2">
+<button type="button" data-list="episodes" data-i="0" data-fn="pick" style="all: unset; cursor: pointer; display: flex; gap: 16px; align-items: baseline; width: 100%; padding: 16px 0; border-bottom: 1px dashed rgba(246,239,226,.22); opacity: 1; color: #F6EFE2">
 <span aria-hidden="true" style="position: absolute; right: -9px; top: 24px; width: 12px; height: 12px; border-radius: 50%; border: 2px solid #F0AC15; background: #F0AC15"></span>
 <span style="font-weight: 700; color: #F0AC15; font-size: 20px; min-width: 32px">01</span>
 <span><span style="display: block; font-size: 19px; font-weight: 700">أثر الكلمة ما بين الكاتب والجمهور</span><span style="color: #CFC6E0; font-size: 15px">مع الكاتبة فايقة العلي</span></span>
@@ -695,7 +695,7 @@
 </li>
 
 <li data-ep="" style="position: relative; padding: 0 28px 0 0">
-<button type="button" data-list="episodes" data-i="1" data-fn="pick" style="all: unset; cursor: pointer; display: flex; gap: 16px; align-items: baseline; width: 100%; padding: 16px 0; border-bottom: 1px dashed #4A3F80; opacity: .72; color: #F6EFE2">
+<button type="button" data-list="episodes" data-i="1" data-fn="pick" style="all: unset; cursor: pointer; display: flex; gap: 16px; align-items: baseline; width: 100%; padding: 16px 0; border-bottom: 1px dashed rgba(246,239,226,.22); opacity: .72; color: #F6EFE2">
 <span aria-hidden="true" style="position: absolute; right: -9px; top: 24px; width: 12px; height: 12px; border-radius: 50%; border: 2px solid #F0AC15; background: #2A1F5C"></span>
 <span style="font-weight: 700; color: #F0AC15; font-size: 20px; min-width: 32px">02</span>
 <span><span style="display: block; font-size: 19px; font-weight: 700">وراء الغلاف</span><span style="color: #CFC6E0; font-size: 15px">مع الكاتب والناشر عبدالعزيز محمد</span></span>
@@ -703,7 +703,7 @@
 </li>
 
 <li data-ep="" style="position: relative; padding: 0 28px 0 0">
-<button type="button" data-list="episodes" data-i="2" data-fn="pick" style="all: unset; cursor: pointer; display: flex; gap: 16px; align-items: baseline; width: 100%; padding: 16px 0; border-bottom: 1px dashed #4A3F80; opacity: .72; color: #F6EFE2">
+<button type="button" data-list="episodes" data-i="2" data-fn="pick" style="all: unset; cursor: pointer; display: flex; gap: 16px; align-items: baseline; width: 100%; padding: 16px 0; border-bottom: 1px dashed rgba(246,239,226,.22); opacity: .72; color: #F6EFE2">
 <span aria-hidden="true" style="position: absolute; right: -9px; top: 24px; width: 12px; height: 12px; border-radius: 50%; border: 2px solid #F0AC15; background: #2A1F5C"></span>
 <span style="font-weight: 700; color: #F0AC15; font-size: 20px; min-width: 32px">03</span>
 <span><span style="display: block; font-size: 19px; font-weight: 700">بين القانون والكتابة… ثقة ومسؤولية</span><span style="color: #CFC6E0; font-size: 15px">مع الكاتبة والمحامية عائشة الظاهري</span></span>
@@ -711,7 +711,7 @@
 </li>
 
 <li data-ep="" style="position: relative; padding: 0 28px 0 0">
-<button type="button" data-list="episodes" data-i="3" data-fn="pick" style="all: unset; cursor: pointer; display: flex; gap: 16px; align-items: baseline; width: 100%; padding: 16px 0; border-bottom: 1px dashed #4A3F80; opacity: .72; color: #F6EFE2">
+<button type="button" data-list="episodes" data-i="3" data-fn="pick" style="all: unset; cursor: pointer; display: flex; gap: 16px; align-items: baseline; width: 100%; padding: 16px 0; border-bottom: 1px dashed rgba(246,239,226,.22); opacity: .72; color: #F6EFE2">
 <span aria-hidden="true" style="position: absolute; right: -9px; top: 24px; width: 12px; height: 12px; border-radius: 50%; border: 2px solid #F0AC15; background: #2A1F5C"></span>
 <span style="font-weight: 700; color: #F0AC15; font-size: 20px; min-width: 32px">04</span>
 <span><span style="display: block; font-size: 19px; font-weight: 700">بوصلة الكوتش: أخلاقيات ومهارة وأثر</span><span style="color: #CFC6E0; font-size: 15px">مع الكوتش عبير المطروشي</span></span>
@@ -719,7 +719,7 @@
 </li>
 
 <li data-ep="" style="position: relative; padding: 0 28px 0 0">
-<button type="button" data-list="episodes" data-i="4" data-fn="pick" style="all: unset; cursor: pointer; display: flex; gap: 16px; align-items: baseline; width: 100%; padding: 16px 0; border-bottom: 1px dashed #4A3F80; opacity: .72; color: #F6EFE2">
+<button type="button" data-list="episodes" data-i="4" data-fn="pick" style="all: unset; cursor: pointer; display: flex; gap: 16px; align-items: baseline; width: 100%; padding: 16px 0; border-bottom: 1px dashed rgba(246,239,226,.22); opacity: .72; color: #F6EFE2">
 <span aria-hidden="true" style="position: absolute; right: -9px; top: 24px; width: 12px; height: 12px; border-radius: 50%; border: 2px solid #F0AC15; background: #2A1F5C"></span>
 <span style="font-weight: 700; color: #F0AC15; font-size: 20px; min-width: 32px">05</span>
 <span><span style="display: block; font-size: 19px; font-weight: 700">من الكلمة إلى الوطن… كيف يصنع الشاب أثره؟</span><span style="color: #CFC6E0; font-size: 15px">مع الكاتب سعود الشيباني</span></span>
@@ -727,7 +727,7 @@
 </li>
 
 <li data-ep="" style="position: relative; padding: 0 28px 0 0">
-<button type="button" data-list="episodes" data-i="5" data-fn="pick" style="all: unset; cursor: pointer; display: flex; gap: 16px; align-items: baseline; width: 100%; padding: 16px 0; border-bottom: 1px dashed #4A3F80; opacity: .72; color: #F6EFE2">
+<button type="button" data-list="episodes" data-i="5" data-fn="pick" style="all: unset; cursor: pointer; display: flex; gap: 16px; align-items: baseline; width: 100%; padding: 16px 0; border-bottom: 1px dashed rgba(246,239,226,.22); opacity: .72; color: #F6EFE2">
 <span aria-hidden="true" style="position: absolute; right: -9px; top: 24px; width: 12px; height: 12px; border-radius: 50%; border: 2px solid #F0AC15; background: #2A1F5C"></span>
 <span style="font-weight: 700; color: #F0AC15; font-size: 20px; min-width: 32px">06</span>
 <span><span style="display: block; font-size: 19px; font-weight: 700">من الحنين… إلى الكلمة والأثر</span><span style="color: #CFC6E0; font-size: 15px">مع الكاتبة رباب الطاهري</span></span>
@@ -735,7 +735,7 @@
 </li>
 
 <li data-ep="" style="position: relative; padding: 0 28px 0 0">
-<button type="button" data-list="episodes" data-i="6" data-fn="pick" style="all: unset; cursor: pointer; display: flex; gap: 16px; align-items: baseline; width: 100%; padding: 16px 0; border-bottom: 1px dashed #4A3F80; opacity: .72; color: #F6EFE2">
+<button type="button" data-list="episodes" data-i="6" data-fn="pick" style="all: unset; cursor: pointer; display: flex; gap: 16px; align-items: baseline; width: 100%; padding: 16px 0; border-bottom: 1px dashed rgba(246,239,226,.22); opacity: .72; color: #F6EFE2">
 <span aria-hidden="true" style="position: absolute; right: -9px; top: 24px; width: 12px; height: 12px; border-radius: 50%; border: 2px solid #F0AC15; background: #2A1F5C"></span>
 <span style="font-weight: 700; color: #F0AC15; font-size: 20px; min-width: 32px">07</span>
 <span><span style="display: block; font-size: 19px; font-weight: 700">من غرس القيم إلى صناعة الأثر</span><span style="color: #CFC6E0; font-size: 15px">مع الكاتب وليد المرزوقي · ختام الموسم الأول</span></span>
@@ -748,11 +748,11 @@
 <div style="flex: 1 1 100%">
 <h3 style="margin: 24px 0 24px; font-family: 'IBM Plex Sans Arabic', sans-serif; font-weight: 700; font-size: 40px; font-weight: 700; color: #F6EFE2">ماذا قال المستمعون؟</h3>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: 20px">
-<figure style="margin: 0; background: #3A2E78; border-radius: 24px; padding: 28px; display: flex; flex-direction: column; gap: 16px"><blockquote style="margin: 0; font-size: 18px; line-height: 1.8">«حين يستقر الشغف في أعماق القلب، تتحالف الحواس والجوارح لتصنع من المستحيل معجزةً تُرى وتُحس. شكرًا للمتميزة والمبدعة أ. فاطمة البلوشي، صاحبة الحس الإبداعي وصانعة الأثر، وشكرًا على جهودها وحرصها على إنجاح هذا البودكاست المثري والمؤثر.»</blockquote><figcaption style="margin-top: auto; font-size: 14px; color: #CFC6E0">من تعليقات المستمعين</figcaption></figure>
-<figure style="margin: 0; background: #3A2E78; border-radius: 24px; padding: 28px; display: flex; flex-direction: column; gap: 16px"><blockquote style="margin: 0; font-size: 18px; line-height: 1.8">«ما شاء الله، حوار شيق، وكلمات موزونة، ونقاط حساسة، وجهود واضحة. وفقكم الله… استمروا.»</blockquote><figcaption style="margin-top: auto; font-size: 14px; color: #CFC6E0">من تعليقات المستمعين</figcaption></figure>
+<figure style="margin: 0; background: #1C1830; border-radius: 24px; padding: 28px; display: flex; flex-direction: column; gap: 16px"><blockquote style="margin: 0; font-size: 18px; line-height: 1.8">«حين يستقر الشغف في أعماق القلب، تتحالف الحواس والجوارح لتصنع من المستحيل معجزةً تُرى وتُحس. شكرًا للمتميزة والمبدعة أ. فاطمة البلوشي، صاحبة الحس الإبداعي وصانعة الأثر، وشكرًا على جهودها وحرصها على إنجاح هذا البودكاست المثري والمؤثر.»</blockquote><figcaption style="margin-top: auto; font-size: 14px; color: #CFC6E0">من تعليقات المستمعين</figcaption></figure>
+<figure style="margin: 0; background: #1C1830; border-radius: 24px; padding: 28px; display: flex; flex-direction: column; gap: 16px"><blockquote style="margin: 0; font-size: 18px; line-height: 1.8">«ما شاء الله، حوار شيق، وكلمات موزونة، ونقاط حساسة، وجهود واضحة. وفقكم الله… استمروا.»</blockquote><figcaption style="margin-top: auto; font-size: 14px; color: #CFC6E0">من تعليقات المستمعين</figcaption></figure>
 <figure style="margin: 0; background: #F0AC15; color: #120F24; border-radius: 24px; padding: 28px; display: flex; flex-direction: column; gap: 16px"><blockquote style="margin: 0; font-size: 18px; line-height: 1.8">«صدق يعطيكم العافية، اندمجت فيها لدرجة إني ما حسيت إلا وصلتوا الخاتمة. الموضوع جد نحتاج إن نعرفه ككتّاب، خاصة سالفة العقد اللي يتهاونون فيه بس لأنهم يبون ينشرون الكتاب.»</blockquote><figcaption style="margin-top: auto; font-size: 14px; color: #3A3354">من تعليقات المستمعين</figcaption></figure>
-<figure style="margin: 0; background: #3A2E78; border-radius: 24px; padding: 28px; display: flex; flex-direction: column; gap: 16px"><blockquote style="margin: 0; font-size: 18px; line-height: 1.8">«تعلمتُ من بودكاست ريشة أن الإنسان فكرٌ، وبصمةٌ، وأثرٌ، وأن النية السليمة تبارك الجهد والعمل، وأن تقارب الأرواح يولّد اتحاد الأهداف، وأن النوافذ في الحياة كثيرة جدًا لكن الموفق يلهمه الله لانتقاء النوافذ المطلة على العلم والإلهام والأمل. شكرًا لك أ. فاطمة على جهودك ووجودك.»</blockquote><figcaption style="margin-top: auto; font-size: 14px; color: #CFC6E0">من تعليقات المستمعين</figcaption></figure>
-<figure style="margin: 0; background: #3A2E78; border-radius: 24px; padding: 28px; display: flex; flex-direction: column; gap: 16px"><blockquote style="margin: 0; font-size: 18px; line-height: 1.8">«الحلقة ممتعة، والمحاورة ما شاء الله عليها مستمعة جيدة، خلتنا نركز ع القصص اللي ذكرها الضيف. ونترقب منج أختي فاطمة حلقات وضيوف مميزين.»</blockquote><figcaption style="margin-top: auto; font-size: 14px; color: #CFC6E0">من تعليقات المستمعين</figcaption></figure>
+<figure style="margin: 0; background: #1C1830; border-radius: 24px; padding: 28px; display: flex; flex-direction: column; gap: 16px"><blockquote style="margin: 0; font-size: 18px; line-height: 1.8">«تعلمتُ من بودكاست ريشة أن الإنسان فكرٌ، وبصمةٌ، وأثرٌ، وأن النية السليمة تبارك الجهد والعمل، وأن تقارب الأرواح يولّد اتحاد الأهداف، وأن النوافذ في الحياة كثيرة جدًا لكن الموفق يلهمه الله لانتقاء النوافذ المطلة على العلم والإلهام والأمل. شكرًا لك أ. فاطمة على جهودك ووجودك.»</blockquote><figcaption style="margin-top: auto; font-size: 14px; color: #CFC6E0">من تعليقات المستمعين</figcaption></figure>
+<figure style="margin: 0; background: #1C1830; border-radius: 24px; padding: 28px; display: flex; flex-direction: column; gap: 16px"><blockquote style="margin: 0; font-size: 18px; line-height: 1.8">«الحلقة ممتعة، والمحاورة ما شاء الله عليها مستمعة جيدة، خلتنا نركز ع القصص اللي ذكرها الضيف. ونترقب منج أختي فاطمة حلقات وضيوف مميزين.»</blockquote><figcaption style="margin-top: auto; font-size: 14px; color: #CFC6E0">من تعليقات المستمعين</figcaption></figure>
 <figure style="margin: 0; background: #F0AC15; color: #120F24; border-radius: 24px; padding: 28px; display: flex; flex-direction: column; gap: 16px"><blockquote style="margin: 0; font-size: 18px; line-height: 1.8">«استمتعت والله بدون مجاملة، حلقة مثرية، وحبيت القصص اللي يسردها في طفولته وكيف انزرع فيه حب الكتابة والكتب. ما شاء الله فاطمة، اتوفقتي في اختيار ضيوفج، خليتي لحلقاتج معنى.»</blockquote><figcaption style="margin-top: auto; font-size: 14px; color: #3A3354">من تعليقات المستمعين</figcaption></figure>
 </div>
 </div>
@@ -773,11 +773,11 @@
 
 <!-- NEWS (suggestion) -->
 <section id="news" style="padding: 112px clamp(16px, 5vw, 72px); background: #F6EFE2; color: #120F24">
-<p style="margin: 0; font-family: 'IBM Plex Sans Arabic', sans-serif; font-weight: 700; color: #B8460F; font-size: 18px">في الإعلام</p>
+<p style="margin: 0; font-family: 'IBM Plex Sans Arabic', sans-serif; font-weight: 700; color: #8A5A00; font-size: 18px">في الإعلام</p>
 <h2 style="margin: 8px 0 48px; font-family: 'IBM Plex Sans Arabic', sans-serif; font-weight: 700; font-size: clamp(44px, 6vw, 80px); line-height: 1.1">أحدث الأخبار</h2>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(340px, 100%), 1fr)); gap: 24px">
-<article style="background: #FFFFFF; border-radius: 24px; overflow: hidden"><a href="https://www.albayan.ae/culture-art/culture/1562823" target="_blank" rel="noopener" style="display: block; color: inherit; text-decoration: none"><img loading="lazy" decoding="async" src="images/news-1.jpg" alt="فاطمة علي البلوشي مع إصداراتها، من لقاء صحيفة البيان" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block"><div style="padding: 24px"><span style="background: #E8573F; color: #FFF; font-size: 12px; font-weight: 700; padding: 2px 10px; border-radius: 999px">جديد</span><h3 style="margin: 12px 0 8px; font-size: 20px; line-height: 1.6">فاطمة البلوشي: أتطلع إلى استكشاف مساحات أوسع في السرد والكتابة الأدبية</h3><p style="margin: 0 0 14px; color: #5A5170">صحيفة البيان · 5 نوفمبر 2026</p><span style="font-weight: 700; color: #B8460F">اقرأ اللقاء كاملًا ←</span></div></a></article>
-<article style="background: #FFFFFF; border-radius: 24px; overflow: hidden"><a href="https://www.albayan.ae/lifestyle/culture/creativity/68347" target="_blank" rel="noopener" style="display: block; color: inherit; text-decoration: none"><div style="width: 100%; aspect-ratio: 1 / 1; box-sizing: border-box; padding: clamp(24px, 6%, 44px); background: #120F24; color: #F6EFE2; display: flex; flex-direction: column; justify-content: center; gap: 18px"><span style="font-size: 72px; line-height: 0.6; color: #F0AC15; font-weight: 700">“</span><p style="margin: 0; font-size: clamp(20px, 2.2vw, 26px); font-weight: 700; line-height: 1.7">حين يكتب الكاتب، لا يكتب عن الناس فقط، بل يكتب معهم، ومنهم، ولأجلهم.</p><p style="margin: 0; color: #F0AC15; font-weight: 700; font-size: 16px">فاطمة علي البلوشي · يوم الكاتب الإماراتي</p></div><div style="padding: 24px"><h3 style="margin: 0 0 8px; font-size: 20px; line-height: 1.6">كتّاب الإمارات.. صوت المجتمع وصنّاع الوعي والفكر</h3><p style="margin: 0 0 14px; color: #5A5170">صحيفة البيان · 26 مايو 2025</p><span style="font-weight: 700; color: #B8460F">اقرأ التقرير كاملًا ←</span></div></a></article>
+<article style="background: #FFFFFF; border-radius: 24px; overflow: hidden"><a href="https://www.albayan.ae/culture-art/culture/1562823" target="_blank" rel="noopener" style="display: block; color: inherit; text-decoration: none"><img loading="lazy" decoding="async" src="images/news-1.jpg" alt="فاطمة علي البلوشي مع إصداراتها، من لقاء صحيفة البيان" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block"><div style="padding: 24px"><span style="background: #F0AC15; color: #120F24; font-size: 12px; font-weight: 700; padding: 2px 10px; border-radius: 999px">جديد</span><h3 style="margin: 12px 0 8px; font-size: 20px; line-height: 1.6">فاطمة البلوشي: أتطلع إلى استكشاف مساحات أوسع في السرد والكتابة الأدبية</h3><p style="margin: 0 0 14px; color: #5A5170">صحيفة البيان · 5 نوفمبر 2026</p><span style="font-weight: 700; color: #8A5A00">اقرأ اللقاء كاملًا ←</span></div></a></article>
+<article style="background: #FFFFFF; border-radius: 24px; overflow: hidden"><a href="https://www.albayan.ae/lifestyle/culture/creativity/68347" target="_blank" rel="noopener" style="display: block; color: inherit; text-decoration: none"><div style="width: 100%; aspect-ratio: 1 / 1; box-sizing: border-box; padding: clamp(24px, 6%, 44px); background: #120F24; color: #F6EFE2; display: flex; flex-direction: column; justify-content: center; gap: 18px"><span style="font-size: 72px; line-height: 0.6; color: #F0AC15; font-weight: 700">“</span><p style="margin: 0; font-size: clamp(20px, 2.2vw, 26px); font-weight: 700; line-height: 1.7">حين يكتب الكاتب، لا يكتب عن الناس فقط، بل يكتب معهم، ومنهم، ولأجلهم.</p><p style="margin: 0; color: #F0AC15; font-weight: 700; font-size: 16px">فاطمة علي البلوشي · يوم الكاتب الإماراتي</p></div><div style="padding: 24px"><h3 style="margin: 0 0 8px; font-size: 20px; line-height: 1.6">كتّاب الإمارات.. صوت المجتمع وصنّاع الوعي والفكر</h3><p style="margin: 0 0 14px; color: #5A5170">صحيفة البيان · 26 مايو 2025</p><span style="font-weight: 700; color: #8A5A00">اقرأ التقرير كاملًا ←</span></div></a></article>
 </div>
 </section>
 
@@ -819,7 +819,7 @@
 <!-- MOBILE BAR -->
 <nav aria-label="إجراءات سريعة" class="mbar" style="position: sticky; bottom: 0; z-index: 5; display: flex; gap: 10px; padding: 12px 16px; background: rgba(18,15,36,.96); border-top: 1px solid #2A2347">
 <a href="#booking" style="flex: 1; text-align: center; background: #F0AC15; color: #120F24; padding: 10px 8px; border-radius: 999px; font-weight: 700; text-decoration: none; line-height: 1.3; font-size: 17px; display: flex; align-items: center; justify-content: center">احجز جلسة لفعالياتك مع فاطمة</a>
-<a href="#compass" style="flex: 1; text-align: center; background: #E8573F; color: #FFF7EC; padding: 10px 8px; border-radius: 999px; font-weight: 700; text-decoration: none; line-height: 1.3; font-size: 17px; display: flex; align-items: center; justify-content: center">اطلب دفتر بوصلة وأثر</a>
+<a href="#compass" style="flex: 1; text-align: center; background: #120F24; color: #F0AC15; box-shadow: inset 0 0 0 2px #F0AC15; padding: 10px 8px; border-radius: 999px; font-weight: 700; text-decoration: none; line-height: 1.3; font-size: 17px; display: flex; align-items: center; justify-content: center">اطلب دفتر بوصلة وأثر</a>
 </nav>
 
 </div>

@@ -10,6 +10,28 @@ a{color:#F0AC15}a:hover{color:#FFD36B}
 @media (max-width: 899px){.hbook{display:none !important}}
 form input, form select, form textarea{width:100%;box-sizing:border-box;min-width:0}
 form{align-content:start}
+/* ===== التصفح القصصي: حركة مرتبطة بالتمرير (CSS فقط) ===== */
+.thread{display:none}
+@keyframes rise{from{opacity:0;translate:0 48px}to{opacity:1;translate:0 0}}
+@keyframes riseSoft{from{opacity:0;translate:0 28px}to{opacity:1;translate:0 0}}
+@keyframes pop{from{opacity:0;scale:.6}to{opacity:1;scale:1}}
+@keyframes grow{from{scale:1 0}to{scale:1 1}}
+@keyframes heroOut{from{opacity:1;translate:0 0}to{opacity:.15;translate:0 -80px}}
+@keyframes photoIn{from{opacity:0;translate:0 60px;scale:.94}to{opacity:1;translate:0 0;scale:1}}
+@keyframes slideSide{from{opacity:0;translate:-60px 0}to{opacity:1;translate:0 0}}
+@keyframes secIn{from{clip-path:inset(0 5% 0 5% round 56px 56px 0 0);translate:0 40px}to{clip-path:inset(0 0 0 0 round 0);translate:0 0}}
+@supports (animation-timeline: view()){
+ @media (prefers-reduced-motion: no-preference){
+  .thread{display:block;position:fixed;top:0;right:0;width:5px;height:100vh;z-index:6;background:#F0AC15;transform-origin:50% 0;animation:grow linear both;animation-timeline:scroll(root);pointer-events:none}
+  #home > div:first-child{animation:heroOut linear both;animation-timeline:view();animation-range:exit 10% exit 90%}
+  section:not(#home) h2, section:not(#home) > p:first-child, section:not(#home) h3{animation:rise linear both;animation-timeline:view();animation-range:entry 5% entry 75%}
+  section:not(#home) figure, section:not(#home) article, section:not(#home) li, #partners div > div{animation:riseSoft linear both;animation-timeline:view();animation-range:entry 0% entry 55%}
+  section:not(#home) img{animation:photoIn linear both;animation-timeline:view();animation-range:entry 0% entry 70%}
+  #books [style*="scroll-snap-type"] img{animation:slideSide linear both;animation-timeline:view(inline);animation-range:entry 0% entry 60%}
+  section[id]:not(#home){animation:secIn linear both;animation-timeline:view();animation-range:entry 0% entry 35%}
+  .num{animation:pop linear both;animation-timeline:view();animation-range:entry 10% entry 80%}
+ }
+}
 html{scroll-behavior:smooth}
 .skip{position:absolute;inset-inline-start:8px;top:8px;transform:translateY(-200%);z-index:9;background:#F0AC15;color:#120F24;padding:10px 16px;border-radius:999px;font-weight:700}
 .skip:focus{transform:none}
