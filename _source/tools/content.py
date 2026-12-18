@@ -192,21 +192,21 @@ ROT = ['-1', '1', '-0.5', '0.5']
 
 
 def session_card(i, text):
-    gold = i % 2 == 1
+    gold = i % 2 == 0
     return ('<figure style="margin: 0; background: ' + ('#F0AC15' if gold else '#FFFFFF') +
             '; color: #120F24; border-radius: 28px; padding: 32px; display: flex; flex-direction: column; gap: 24px; transform: rotate(' + ROT[i % 4] + 'deg)">\n' +
             QUOTE.format(fill='#120F24' if gold else '#F0AC15') + '\n' +
             '<blockquote style="margin: 0; font-size: 20px; line-height: 1.8">«' + html.escape(text, quote=False) + '»</blockquote>\n' +
-            '<figcaption style="margin-top: auto; font-size: 15px; color: ' + ('#3A3354' if gold else '#5A5170') + '">من رسائل الحضور</figcaption>\n' +
+            '<figcaption style="margin-top: auto; font-size: 15px; color: ' + ('#3B3833' if gold else '#5C5852') + '">من رسائل الحضور</figcaption>\n' +
             '</figure>\n')
 
 
 def reesha_card(i, text):
-    gold = i % 3 == 2
-    return ('<figure style="margin: 0; background: ' + ('#F0AC15; color: #120F24' if gold else '#1C1830') +
+    gold = i % 2 == 0
+    return ('<figure style="margin: 0; background: ' + ('#F0AC15' if gold else '#FFFFFF') + '; color: #120F24' +
             '; border-radius: 24px; padding: 28px; display: flex; flex-direction: column; gap: 16px">' +
             '<blockquote style="margin: 0; font-size: 18px; line-height: 1.8">«' + html.escape(text, quote=False) + '»</blockquote>' +
-            '<figcaption style="margin-top: auto; font-size: 14px; color: ' + ('#3A3354' if gold else '#CFC6E0') + '">من تعليقات المستمعين</figcaption></figure>')
+            '<figcaption style="margin-top: auto; font-size: 14px; color: ' + ('#3B3833' if gold else '#5C5852') + '">من تعليقات المستمعين</figcaption></figure>')
 
 
 def apply(s, new, old):
