@@ -13,7 +13,8 @@ built = json.load(open(os.environ.get('FAB_BUILT') or os.path.join(tempfile.gett
 # contact details come from the page itself (single source of truth)
 WA = re.search(r'https://wa\.me/(\d+)', built['body']).group(1)
 MAILTO = re.search(r'href="(mailto:[^"?]+)"', built['body']).group(1)
-IG = 'https://www.instagram.com/fatmaalialblooshi/'
+IG = 'https://www.instagram.com/' + re.search(r'href="https://instagram\.com/([A-Za-z0-9._]+)"', built['body']).group(1) + '/'
+PRICE = re.search(r'>(\d+) درهم<', built['body']).group(1)
 REESHA = 'https://www.youtube.com/playlist?list=PLpXfICaDJsor_Xjp1R-KH8VYg0NVzjyV8'
 
 # ---------------- images ----------------
@@ -130,7 +131,7 @@ for name, desc, img in books:
 graph.append({'@type': 'Product', 'name': 'دفتر بوصلة وأثر', 'alternateName': 'Bawsala wa Athar Journal',
               'description': 'دفتر تفاعلي لتطوير الذات: أسئلة تأملية، وصفحات لتحديد الأهداف ومتابعة الأثر، ومساحة حرّة للكتابة. بأربعة ألوان، لنفسك أو هدية لشخص قريب أو لزميل في العمل.',
               'brand': {'@type': 'Brand', 'name': 'FAB Creatives'}, 'url': DOMAIN + '/#compass',
-              'offers': {'@type': 'Offer', 'price': '90', 'priceCurrency': 'AED', 'url': DOMAIN + '/#compass', 'seller': {'@id': PID}}, 'color': ['أسود', 'كحلي', 'سماوي', 'أخضر'],
+              'offers': {'@type': 'Offer', 'price': PRICE, 'priceCurrency': 'AED', 'url': DOMAIN + '/#compass', 'seller': {'@id': PID}}, 'color': ['أسود', 'كحلي', 'سماوي', 'أخضر'],
               'image': [DOMAIN + '/images/' + f for f in ['journal-four.jpg', 'journal-black.jpg', 'journal-navy.jpg', 'journal-sky.jpg', 'journal-green.jpg']]})
 for name, st in [('جلسة ملهمة', 'التحدث في المؤتمرات والفعاليات · Keynote and Inspirational Talks'),
                  ('ورشة تفاعلية', 'ورش تفاعلية في تطوير الذات · Interactive Workshops'),
