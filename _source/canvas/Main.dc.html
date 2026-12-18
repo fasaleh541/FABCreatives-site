@@ -675,18 +675,18 @@ form{align-content:start}
 </section>
 
 <!-- REESHA -->
-<section id="reesha" style="padding: 112px clamp(16px, 5vw, 72px); background: #FFFFFF; color: #120F24; display: flex; flex-wrap: wrap; gap: 56px">
+<section id="reesha" style="padding: 112px clamp(16px, 5vw, 72px); background: #120F24; color: #F6EFE2; border-bottom: 1px solid rgba(240,172,21,.35); display: flex; flex-wrap: wrap; gap: 56px">
 <div style="flex: 1 1 320px">
 <img src="./images/reesha-logo.png" alt="شعار بودكاست ريشة" style="width: 130px; height: auto; display: block">
-<h2 style="margin: 16px 0; font-family: 'IBM Plex Sans Arabic', sans-serif; font-weight: 700; font-size: clamp(64px, 8vw, 112px); line-height: 1; color: #8A5A00">ريشة<span style="position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; border: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap"> — بودكاست فاطمة علي البلوشي</span></h2>
-<p style="margin: 0 0 28px; font-size: 20px; line-height: 1.8; color: #3A3354">بعض القصص… أجمل لما نسمعها بصوت أصحابها.</p>
-<p style="margin: 0 0 28px; max-width: 460px; border: 1.5px solid rgba(18,15,36,.18); border-radius: 20px; padding: 20px 22px; font-size: 18px; line-height: 1.9; color: #3A3354">«ريشة» مساحة للحوار، أقترب فيها من الإنسان خلف التجربة، وأستمع إلى حكايات وأفكار ومواقف تستحق أن تُروى.</p>
+<h2 style="margin: 16px 0; font-family: 'IBM Plex Sans Arabic', sans-serif; font-weight: 700; font-size: clamp(64px, 8vw, 112px); line-height: 1; color: #F0AC15">ريشة<span style="position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; border: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap"> — بودكاست فاطمة علي البلوشي</span></h2>
+<p style="margin: 0 0 28px; font-size: 20px; line-height: 1.8; color: #E3DBF2">بعض القصص… أجمل لما نسمعها بصوت أصحابها.</p>
+<p style="margin: 0 0 28px; max-width: 460px; border: 1.5px solid rgba(246,239,226,.22); border-radius: 20px; padding: 20px 22px; font-size: 18px; line-height: 1.9; color: #E3DBF2">«ريشة» مساحة للحوار، أقترب فيها من الإنسان خلف التجربة، وأستمع إلى حكايات وأفكار ومواقف تستحق أن تُروى.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 12px">
 <a href="https://youtube.com/playlist?list=PLpXfICaDJsor_Xjp1R-KH8VYg0NVzjyV8" target="_blank" rel="noopener" style="background: #F0AC15; color: #120F24; padding: 14px 24px; border-radius: 999px; font-weight: 700; text-decoration: none">شاهد على يوتيوب</a>
 </div>
 </div>
 <div style="flex: 999 1 460px; min-width: 0">
-<a data-ep-card="" href="{{epUrl}}" target="_blank" rel="noopener" style="position: sticky; top: 16px; z-index: 2; display: block; border-radius: 24px; overflow: hidden; aspect-ratio: 16 / 9; background: #120F24; box-shadow: 0 24px 48px rgba(18,15,36,.18); margin-bottom: 24px; text-decoration: none">
+<a data-ep-card="" href="{{epUrl}}" target="_blank" rel="noopener" style="position: sticky; top: 16px; z-index: 2; display: block; border-radius: 24px; overflow: hidden; aspect-ratio: 16 / 9; background: #120F24; box-shadow: 0 24px 48px rgba(0,0,0,.35); margin-bottom: 24px; text-decoration: none">
 <img src="{{epThumb}}" alt="الحلقة {{epN}} من بودكاست ريشة: {{epTitle}}" style="width: 100%; height: 100%; object-fit: cover; display: block">
 <span style="position: absolute; inset: 0; background: linear-gradient(to top, rgba(18,15,36,.85), rgba(18,15,36,0) 55%)"></span>
 <span style="position: absolute; right: 20px; bottom: 18px; left: 20px; display: flex; align-items: flex-end; justify-content: space-between; gap: 12px; flex-wrap: wrap">
@@ -694,20 +694,20 @@ form{align-content:start}
 <span style="background: #F0AC15; color: #120F24; font-weight: 700; padding: 10px 18px; border-radius: 999px; white-space: nowrap; display: inline-flex; align-items: center; gap: 8px">شاهد الحلقة <svg viewBox="0 0 24 24" style="width: 14px; height: 14px"><path d="M6 4 L20 12 L6 20 Z" fill="#120F24"></path></svg></span>
 </span>
 </a>
-<ol style="list-style: none; margin: 0 0 120px; padding: 0; border-right: 2px solid rgba(18,15,36,.18)">
+<ol style="list-style: none; margin: 0 0 120px; padding: 0; border-right: 2px solid rgba(246,239,226,.22)">
 <sc-for list="{{episodes}}" as="ep" hint-placeholder-count="7">
 <li data-ep="" style="position: relative; padding: 0 28px 0 0">
-<button type="button" onClick="{{ep.pick}}" style="all: unset; cursor: pointer; display: flex; gap: 16px; align-items: baseline; width: 100%; padding: 16px 0; border-bottom: 1px dashed rgba(18,15,36,.18); opacity: {{ep.op}}; color: #120F24">
-<span aria-hidden="true" style="position: absolute; right: -9px; top: 24px; width: 12px; height: 12px; border-radius: 50%; border: 2px solid #8A5A00; background: {{ep.dot}}"></span>
-<span style="font-weight: 700; color: #8A5A00; font-size: 20px; min-width: 32px">{{ep.n}}</span>
-<span><span style="display: block; font-size: 19px; font-weight: 700">{{ep.title}}</span><span style="color: #5A5170; font-size: 15px">{{ep.guest}}</span></span>
+<button type="button" onClick="{{ep.pick}}" style="all: unset; cursor: pointer; display: flex; gap: 16px; align-items: baseline; width: 100%; padding: 16px 0; border-bottom: 1px dashed rgba(246,239,226,.22); opacity: {{ep.op}}; color: #F6EFE2">
+<span aria-hidden="true" style="position: absolute; right: -9px; top: 24px; width: 12px; height: 12px; border-radius: 50%; border: 2px solid #F0AC15; background: {{ep.dot}}"></span>
+<span style="font-weight: 700; color: #F0AC15; font-size: 20px; min-width: 32px">{{ep.n}}</span>
+<span><span style="display: block; font-size: 19px; font-weight: 700">{{ep.title}}</span><span style="color: #CFC6E0; font-size: 15px">{{ep.guest}}</span></span>
 </button>
 </li>
 </sc-for>
 </ol>
 </div>
 <div style="flex: 1 1 100%">
-<h3 style="margin: 24px 0 24px; font-family: 'IBM Plex Sans Arabic', sans-serif; font-weight: 700; font-size: 40px; font-weight: 700; color: #120F24">ماذا قال المستمعون؟</h3>
+<h3 style="margin: 24px 0 24px; font-family: 'IBM Plex Sans Arabic', sans-serif; font-weight: 700; font-size: 40px; font-weight: 700; color: #F6EFE2">ماذا قال المستمعون؟</h3>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: 20px">
 <figure style="margin: 0; background: #F6EFE2; color: #120F24; border-radius: 24px; padding: 28px; display: flex; flex-direction: column; gap: 16px"><blockquote style="margin: 0; font-size: 18px; line-height: 1.8">«حين يستقر الشغف في أعماق القلب، تتحالف الحواس والجوارح لتصنع من المستحيل معجزةً تُرى وتُحس. وحين يُلهمك الله بفكرة يريد لها أن تبلغ القلوب، يغرس فيك الطموح للسعي خلفها، ويمنحك الإرادة لتصنع من الحجارة سُلّمًا تصعد به نحو المعالي. على هذه الطاولة اجتمعت الأفكار، والكلمات، والقلوب، والأهداف.. شكرًا للمتميزة والمبدعة أ. فاطمة البلوشي، صاحبة الحس الإبداعي، وصانعة الأثر، والغنية عن التعريف، فبصماتها تقول للمجتمع ما عجزت كلماتنا عن قوله.. شكرًا على جهودها وعلى حرصها على إنجاح هذا البودكاست المثري، والمؤثر. ونسأل الله تعالى لها ولنا التوفيق والقبول، وأن ينفع بكلمتنا، وقلمنا.»</blockquote><figcaption style="margin-top: auto; font-size: 14px; color: #5A5170">من تعليقات المستمعين</figcaption></figure>
 <figure style="margin: 0; background: #F6EFE2; color: #120F24; border-radius: 24px; padding: 28px; display: flex; flex-direction: column; gap: 16px"><blockquote style="margin: 0; font-size: 18px; line-height: 1.8">«ما شاء الله، حوار شيق، وكلمات موزونة، ونقاط حساسة، وجهود واضحة. وفقكم الله… استمروا.»</blockquote><figcaption style="margin-top: auto; font-size: 14px; color: #5A5170">من تعليقات المستمعين</figcaption></figure>
@@ -863,7 +863,7 @@ class Component extends DCLogic {
         { n: '05', title: 'من الكلمة إلى الوطن… كيف يصنع الشاب أثره؟', guest: 'مع الكاتب سعود الشيباني', url: 'https://www.youtube.com/watch?v=vhXTWQzM2wI&list=PLpXfICaDJsor_Xjp1R-KH8VYg0NVzjyV8', thumb: 'https://i.ytimg.com/vi/vhXTWQzM2wI/hqdefault.jpg' },
         { n: '06', title: 'من الحنين… إلى الكلمة والأثر', guest: 'مع الكاتبة رباب الطاهري', url: 'https://www.youtube.com/watch?v=Sr9MJmzGm1U&list=PLpXfICaDJsor_Xjp1R-KH8VYg0NVzjyV8', thumb: 'https://i.ytimg.com/vi/Sr9MJmzGm1U/hqdefault.jpg' },
         { n: '07', title: 'من غرس القيم إلى صناعة الأثر', guest: 'مع الكاتب وليد المرزوقي · ختام الموسم الأول', url: 'https://www.youtube.com/watch?v=gbdpbF7n5WU&list=PLpXfICaDJsor_Xjp1R-KH8VYg0NVzjyV8', thumb: 'https://i.ytimg.com/vi/gbdpbF7n5WU/hqdefault.jpg' }
-      ]).map((e, i) => ({ ...e, pick: () => { this.epLock = Date.now(); this.setState({ ep: i }); }, dot: i === this.state.ep ? '#F0AC15' : '#FFFFFF', op: i === this.state.ep ? '1' : '.72' })),
+      ]).map((e, i) => ({ ...e, pick: () => { this.epLock = Date.now(); this.setState({ ep: i }); }, dot: i === this.state.ep ? '#F0AC15' : '#120F24', op: i === this.state.ep ? '1' : '.72' })),
       epThumb: eps[this.state.ep].thumb, epUrl: eps[this.state.ep].url, epTitle: eps[this.state.ep].title, epN: eps[this.state.ep].n
     };
   }
