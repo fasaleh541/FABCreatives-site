@@ -170,7 +170,6 @@ def head(lang, title, desc, url, ld, prefix, og_locale, og_alt):
 <meta name="robots" content="noindex">
 <link rel="canonical" href="{url}">
 <link rel="alternate" hreflang="ar" href="{DOMAIN}/">
-<link rel="alternate" hreflang="en" href="{DOMAIN}/en/">
 <link rel="alternate" hreflang="x-default" href="{DOMAIN}/">
 <meta name="author" content="فاطمة علي البلوشي · Fatma Ali AlBlooshi">
 <meta name="theme-color" content="#120F24">
@@ -204,7 +203,7 @@ def head(lang, title, desc, url, ld, prefix, og_locale, og_alt):
 '''
 
 ar_title = 'فاطمة علي البلوشي | كاتبة إماراتية ومتحدثة ومدربة في تطوير الذات'
-ar_desc = 'الموقع الرسمي لفاطمة علي البلوشي: كاتبة إماراتية وصانعة محتوى ومتحدثة ملهمة ومدربة معتمدة في تطوير الذات. خمسة إصدارات، ودفتر «بوصلة وأثر»، وبودكاست «ريشة»، وجلسات وورش للأفراد والمؤسسات في الإمارات والخليج والوطن العربي وحول العالم، حضوريًا أو عن بُعد.'
+ar_desc = 'فاطمة علي البلوشي، كاتبة ومتحدثة ومدربة في تطوير الذات. جلسات وورش في الإمارات والخليج والوطن العربي وحول العالم، ودفتر بوصلة وأثر.'
 open(os.path.join(SITE, 'index.html'), 'w', encoding='utf-8').write(
     head('ar', ar_title, ar_desc, DOMAIN + '/', ld_ar, '', 'ar_AE', 'en_US') +
     '<body>\n<a class="skip" href="#main">انتقل إلى المحتوى</a>\n' + body +
@@ -226,9 +225,9 @@ open(os.path.join(SITE, 'en/index.html'), 'w', encoding='utf-8').write(
     head('en', en_title, en_desc, DOMAIN + '/en/', ld_en, '../', 'en_US', 'ar_AE') +
     '<body>\n<a class="skip" href="#main">Skip to content</a>\n' + en + '\n</body>\n</html>\n')
 
-alts = '\n'.join(f'    <xhtml:link rel="alternate" hreflang="{l}" href="{DOMAIN}{p}"/>' for l, p in [('ar', '/'), ('en', '/en/'), ('x-default', '/')])
+alts = '\n'.join(f'    <xhtml:link rel="alternate" hreflang="{l}" href="{DOMAIN}{p}"/>' for l, p in [('ar', '/'), ('x-default', '/')])
 open(os.path.join(SITE, 'sitemap.xml'), 'w', encoding='utf-8').write(
     '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' +
-    ''.join(f'  <url>\n    <loc>{DOMAIN}{p}</loc>\n    <lastmod>{TODAY}</lastmod>\n{alts}\n  </url>\n' for p in ['/', '/en/']) + '</urlset>\n')
+    ''.join(f'  <url>\n    <loc>{DOMAIN}{p}</loc>\n    <lastmod>{TODAY}</lastmod>\n{alts}\n  </url>\n' for p in ['/']) + '</urlset>\n')
 open(os.path.join(SITE, 'robots.txt'), 'w', encoding='utf-8').write(f'User-agent: *\nAllow: /\nDisallow: /_source/\n\nSitemap: {DOMAIN}/sitemap.xml\n')
 print('ok; images', len(sizes))
