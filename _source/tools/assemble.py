@@ -34,6 +34,9 @@ og = Image.new('RGB', (1200, 630), (18, 15, 36))
 h = hero.resize((int(hero.width * 630 / hero.height), 630), Image.LANCZOS)
 og.paste(h, (1200 - h.width - 60, 0))
 og.paste(Image.new('RGB', (12, 630), (240, 172, 21)), (1200 - h.width - 72, 0))
+designed = os.path.join(SITE, '_source', 'og-share.jpg')  # designed card with name and titles (_source/tools/og-share.html)
+if os.path.exists(designed):
+    og = Image.open(designed).convert('RGB')
 og.save(os.path.join(img_out, 'og.jpg'), quality=85)
 sizes['og.jpg'] = og.size
 
