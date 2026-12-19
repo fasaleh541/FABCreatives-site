@@ -31,7 +31,6 @@ form{align-content:start}
   section:not(#home) h2, section:not(#home) > p:first-child, section:not(#home) h3{animation:rise linear both;animation-timeline:view();animation-range:entry 5% entry 75%}
   section:not(#home) figure, section:not(#home) article, section:not(#home) li, #partners div > div{animation:riseSoft linear both;animation-timeline:view();animation-range:entry 0% entry 55%}
   section:not(#home) img{animation:photoIn linear both;animation-timeline:view();animation-range:entry 0% entry 70%}
-  #books [style*="scroll-snap-type"] img{animation:slideSide linear both;animation-timeline:view(inline);animation-range:entry 0% entry 60%}
   section[id]:not(#home){animation:secIn linear both;animation-timeline:view();animation-range:entry 0% entry 35%}
   .num{animation:pop linear both;animation-timeline:view();animation-range:entry 10% entry 80%}
  }
