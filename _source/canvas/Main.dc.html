@@ -656,8 +656,8 @@ form{align-content:start}
 </sc-for>
 </div>
 <h3 style="margin: 56px 0 20px; font-weight: 700; font-size: 26px; color: #F0AC15">ومع شخصيات مؤثرة</h3>
-<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(min(38vw, 190px), 1fr)); gap: 28px 18px; padding: 8px 4px 16px">
-<sc-for list="{{vipRest}}" as="ph" hint-placeholder-count="11">
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(max(min(38vw, 190px), calc((100% - 72px) / 5)), 1fr)); gap: 28px 18px; padding: 8px 4px 16px">
+<sc-for list="{{vipRest}}" as="ph" hint-placeholder-count="10">
 <figure style="margin: {{ph.mt}} 0 0; background: #F6EFE2; padding: 8px 8px 28px; border-radius: 4px; box-shadow: 0 12px 24px rgba(0,0,0,.35); transform: rotate({{ph.rot}})"><img src="{{ph.src}}" alt="{{ph.alt}}" loading="lazy" style="display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: cover; object-position: 50% 30%"></figure>
 </sc-for>
 </div>
@@ -924,7 +924,7 @@ class Component extends DCLogic {
     const evCur = evList[this.state.ev];
     const vipAlt = (k) => 'فاطمة علي البلوشي في لقاء مع قيادات وشخصيات مؤثرة (صورة ' + k + ')';
     const vipTop = [1, 2, 3, 4, 5, 6].map((k) => ({ src: './images/vip-' + k + '.jpg', alt: vipAlt(k) }));
-    const vipRest = [7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17].map((k, i) => ({ src: './images/vip-' + k + '.jpg', alt: vipAlt(k), rot: i % 2 ? '2.5deg' : '-3deg', mt: i % 2 ? '14px' : '0px' }));
+    const vipRest = [7, 8, 9, 10, 11, 12, 13, 14, 15, 17].map((k, i) => ({ src: './images/vip-' + k + '.jpg', alt: vipAlt(k), rot: i % 2 ? '2.5deg' : '-3deg', mt: i % 2 ? '14px' : '0px' }));
     const events = evList.map((e, i) => { const on = i === this.state.ev; return { label: e.label, sub: e.sub || '', subShow: e.sub ? 'block' : 'none', pressed: on ? 'true' : 'false', bg: on ? '#F0AC15' : 'transparent', fg: on ? '#120F24' : '#F6EFE2', bd: on ? '#F0AC15' : 'rgba(246,239,226,.28)', fw: on ? '700' : '400', pick: () => this.setState({ ev: i }) }; });
     const evPhotos = Array.from({ length: evCur.photos.length || 4 }, (_, k) => k).map((k) => { const src = evCur.photos[k] || ''; return { n: String(k + 1), src, alt: 'فاطمة علي البلوشي في فعالية «' + evCur.label + '» (صورة ' + (k + 1) + ')', showImg: src ? 'block' : 'none', showSlot: src ? 'none' : 'flex', cap: evCur.cap }; });
     const reviews = (realReviews[bk] ? realReviews[bk].map((_, i) => i + 1) : [1, 2, 3, 4]).map((n) => ({ n: String(n), book: bk, text: (realReviews[bk] || [])[n - 1] || '[رأي قارئ عن ' + bk + ']', who: (realReviews[bk] || [])[n - 1] ? 'من رسائل القرّاء' : '[اسم القارئ ' + n + ']', bg: n === 2 ? '#120F24' : '#FFFFFF', fg: n === 2 ? '#F6EFE2' : '#120F24', cap: n === 2 ? '#D6CFC2' : '#5C5852' }));
