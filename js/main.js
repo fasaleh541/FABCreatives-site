@@ -42,9 +42,9 @@ var WEB3FORMS_KEY = '588392b0-42e2-4aae-a02a-26ee1e7d13b8';
     var idea = fieldOf(form, 'textarea');
     var bad = [];
     var checks = [
-      [name, name.value.trim() ? '' : 'اكتبوا الاسم'],
-      [email, !email.value.trim() ? 'اكتبوا البريد الإلكتروني' : (EMAIL_RE.test(email.value.trim()) ? '' : 'البريد الإلكتروني غير صحيح')],
-      [idea, idea.value.trim() ? '' : 'اكتبوا فكرتكم باختصار']
+      [name, name.value.trim() ? '' : 'الحقل إلزامي'],
+      [email, !email.value.trim() ? 'الحقل إلزامي' : (EMAIL_RE.test(email.value.trim()) ? '' : 'البريد الإلكتروني غير صحيح')],
+      [idea, idea.value.trim() ? '' : 'الحقل إلزامي']
     ];
     checks.forEach(function (c) { setErr(c[0], c[1]); if (c[1]) bad.push(c[0]); });
     if (bad.length) bad[0].focus();
@@ -93,8 +93,8 @@ var WEB3FORMS_KEY = '588392b0-42e2-4aae-a02a-26ee1e7d13b8';
       var f = lab.querySelector('input[type="text"],input[type="email"],input[type="tel"]');
       var t = lab.childNodes[0] && lab.childNodes[0].textContent.trim();
       if (!f) return;
-      if (t === 'الاسم') required.push([f, 'اكتبوا الاسم']);
-      else if (t === 'البريد أو الهاتف') required.push([f, 'اكتبوا البريد أو رقم الهاتف']);
+      if (t === 'الاسم') required.push([f, 'الحقل إلزامي']);
+      else if (t === 'البريد أو الهاتف') required.push([f, 'الحقل إلزامي']);
     });
     required.forEach(function (r) {
       r[0].addEventListener('input', function () { if (r[0].getAttribute('aria-invalid')) setErr(r[0], ''); });
