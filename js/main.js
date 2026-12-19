@@ -112,7 +112,7 @@ var WEB3FORMS_KEY = '588392b0-42e2-4aae-a02a-26ee1e7d13b8';
   });
 })();
 
-// أسهم للتنقل بين صور حفلات التوقيع على اللابتوب (الماوس لا يسحب)
+// أسهم للتنقل بين صور الشرائط (حفلات التوقيع، اللقاءات) على اللابتوب (الماوس لا يسحب)
 // تُضاف من جديد كلما أعيد رسم قسم الكتب (مثلًا بعد فتح انطباعات القرّاء)
 (function () {
   if (!window.matchMedia('(hover: hover) and (pointer: fine)').matches) return;
@@ -140,8 +140,9 @@ var WEB3FORMS_KEY = '588392b0-42e2-4aae-a02a-26ee1e7d13b8';
     });
   }
   addArrows();
-  var books = document.querySelector('[data-island="books"]');
-  if (books && window.MutationObserver) new MutationObserver(addArrows).observe(books, { childList: true });
+  if (window.MutationObserver) document.querySelectorAll('[data-island]').forEach(function (isl) {
+    new MutationObserver(addArrows).observe(isl, { childList: true, subtree: true });
+  });
 })();
 
 // Date fields: choose from the calendar only (no typing).
