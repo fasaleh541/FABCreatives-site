@@ -87,8 +87,23 @@ var WEB3FORMS_KEY = '588392b0-42e2-4aae-a02a-26ee1e7d13b8';
 
   document.querySelectorAll('form[data-wa-form]:not([data-contact])').forEach(function (form) {
     var btn = form.querySelector('button');
+    // الحقول الإلزامية في نموذج الحجز: الاسم ووسيلة التواصل
+    var required = [];
+    form.querySelectorAll('label').forEach(function (lab) {
+      var f = lab.querySelector('input[type="text"],input[type="email"],input[type="tel"]');
+      var t = lab.childNodes[0] && lab.childNodes[0].textContent.trim();
+      if (!f) return;
+      if (t === 'الاسم') required.push([f, 'اكتبوا الاسم']);
+      else if (t === 'البريد أو الهاتف') required.push([f, 'اكتبوا البريد أو رقم الهاتف']);
+    });
+    required.forEach(function (r) {
+      r[0].addEventListener('input', function () { if (r[0].getAttribute('aria-invalid')) setErr(r[0], ''); });
+    });
     function send(e) {
       e.preventDefault();
+      var bad = [];
+      required.forEach(function (r) { var m = r[0].value.trim() ? '' : r[1]; setErr(r[0], m); if (m) bad.push(r[0]); });
+      if (bad.length) { bad[0].focus(); return; }
       var l = lines(form);
       if (!l.length) { var first = form.querySelector('input,textarea'); if (first) first.focus(); return; }
       var text = form.getAttribute('data-wa-form') + '\n\n' + l.join('\n');

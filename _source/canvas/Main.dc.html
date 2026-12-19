@@ -606,7 +606,7 @@ form{align-content:start}
 </div>
 <div id="journal-order" style="scroll-margin-top: 30vh; display: flex; flex-wrap: wrap; align-items: center; gap: 20px">
 <span style="font-family: 'IBM Plex Sans Arabic', sans-serif; font-weight: 700; font-size: 32px; font-weight: 700">90 درهم</span>
-<a href="https://wa.me/971524300133?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B7%D9%84%D8%A8%20%D8%AF%D9%81%D8%AA%D8%B1%20%D8%A8%D9%88%D8%B5%D9%84%D8%A9%20%D9%88%D8%A3%D8%AB%D8%B1" target="_blank" rel="noopener" style="background: #120F24; color: #F6EFE2; padding: 16px 28px; border-radius: 999px; font-weight: 700; text-decoration: none">اطلب دفترك عبر واتساب</a>
+<a href="{{journalWa}}" target="_blank" rel="noopener" style="background: #120F24; color: #F6EFE2; padding: 16px 28px; border-radius: 999px; font-weight: 700; text-decoration: none">اطلب دفترك عبر واتساب</a>
 </div>
 <p style="margin: 12px 0 0; font-size: 14px; color: #5C5852">السعر لا يشمل التوصيل</p>
 </div>
@@ -930,7 +930,7 @@ class Component extends DCLogic {
     const evPhotos = Array.from({ length: evCur.photos.length || 4 }, (_, k) => k).map((k) => { const src = evCur.photos[k] || ''; return { n: String(k + 1), src, alt: 'فاطمة علي البلوشي في فعالية «' + evCur.label + '» (صورة ' + (k + 1) + ')', showImg: src ? 'block' : 'none', showSlot: src ? 'none' : 'flex', cap: evCur.cap }; });
     const reviews = (realReviews[bk] ? realReviews[bk].map((_, i) => i + 1) : [1, 2, 3, 4]).map((n) => ({ n: String(n), book: bk, text: (realReviews[bk] || [])[n - 1] || '[رأي قارئ عن ' + bk + ']', who: (realReviews[bk] || [])[n - 1] ? 'من رسائل القرّاء' : '[اسم القارئ ' + n + ']', bg: n === 2 ? '#120F24' : '#FFFFFF', fg: n === 2 ? '#F6EFE2' : '#120F24', cap: n === 2 ? '#D6CFC2' : '#5C5852' }));
     return {
-      events, evPhotos, vipTop, vipRest, vipShow: evCur.vip ? 'block' : 'none', evGridShow: evCur.vip ? 'none' : 'grid', bookCards, reviews, revShow: this.state.book >= 0 ? 'block' : 'none', revBook: bk, closeRev: () => { this.setState({ book: -1 }); const el = document.getElementById('books'); if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, journalColor: cur.hex, journalPhoto: cur.photo, journalInk: cur.ink, colorName: cur.name,
+      events, evPhotos, vipTop, vipRest, vipShow: evCur.vip ? 'block' : 'none', evGridShow: evCur.vip ? 'none' : 'grid', bookCards, reviews, revShow: this.state.book >= 0 ? 'block' : 'none', revBook: bk, closeRev: () => { this.setState({ book: -1 }); const el = document.getElementById('books'); if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, journalColor: cur.hex, journalWa: 'https://wa.me/971524300133?text=' + encodeURIComponent('أرغب في طلب دفتر بوصلة وأثر\nاللون: ' + cur.name + '\nالكمية: \nملاحظات: '), journalPhoto: cur.photo, journalInk: cur.ink, colorName: cur.name,
       colors: list.map((c, i) => ({ ...c, ring: i === this.state.picked ? '#120F24' : 'transparent', pick: () => this.setState({ picked: i }) })),
       episodes: (eps = [
         { n: '01', title: 'أثر الكلمة ما بين الكاتب والجمهور', guest: 'مع الكاتبة فايقة العلي', url: 'https://www.youtube.com/watch?v=mZ1y22BgIYM&list=PLpXfICaDJsor_Xjp1R-KH8VYg0NVzjyV8', thumb: 'https://i.ytimg.com/vi/mZ1y22BgIYM/hqdefault.jpg' },
