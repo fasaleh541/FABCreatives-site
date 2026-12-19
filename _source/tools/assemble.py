@@ -13,6 +13,7 @@ built = json.load(open(os.environ.get('FAB_BUILT') or os.path.join(tempfile.gett
 # contact details come from the page itself (single source of truth)
 WA = re.search(r'https://wa\.me/(\d+)', built['body']).group(1)
 MAILTO = re.search(r'href="(mailto:[^"?]+)"', built['body']).group(1)
+DARQESSA = 'https://darqessa.ae/authors/%D9%81%D8%A7%D8%B7%D9%85%D8%A9-%D8%B9%D9%84%D9%8A-%D8%A7%D9%84%D8%A8%D9%84%D9%88%D8%B4%D9%8A'
 IG = 'https://www.instagram.com/' + re.search(r'href="https://instagram\.com/([A-Za-z0-9._]+)"', built['body']).group(1) + '/'
 PRICE = re.search(r'>(\d+) درهم<', built['body']).group(1)
 REESHA = 'https://www.youtube.com/playlist?list=PLpXfICaDJsor_Xjp1R-KH8VYg0NVzjyV8'
@@ -115,7 +116,7 @@ person = {
     'knowsLanguage': ['ar', 'en'],
     'email': MAILTO,
     'telephone': '+' + WA,
-    'sameAs': [IG, REESHA],
+    'sameAs': [IG, REESHA, DARQESSA],
     'subjectOf': news,
 }
 graph = [person,
@@ -153,7 +154,7 @@ ld_en = json.dumps({'@context': 'https://schema.org', '@graph': [
      'isPartOf': {'@id': DOMAIN + '/#website'}, 'about': {'@id': PID}},
     {'@type': 'Person', '@id': PID, 'name': 'Fatma Ali AlBlooshi', 'alternateName': ['فاطمة علي البلوشي', 'Fatma AlBlooshi', 'Fatma Al Blooshi'],
      'url': DOMAIN + '/en/', 'jobTitle': ['Emirati Author', 'Arabic Content Creator', 'Public Speaker', 'Certified Personal Development Trainer'],
-     'brand': {'@type': 'Brand', 'name': 'FAB Creatives'}, 'sameAs': [IG, REESHA]},
+     'brand': {'@type': 'Brand', 'name': 'FAB Creatives'}, 'sameAs': [IG, REESHA, DARQESSA]},
 ]}, ensure_ascii=False, indent=1)
 
 def head(lang, title, desc, url, ld, prefix, og_locale, og_alt):
